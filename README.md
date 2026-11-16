@@ -26,6 +26,8 @@ Aplikasi akan menampilkan alamat lokal pada terminal. Untuk build paket portabel
 
 Deployment produksi menggunakan Docker Compose dan PostgreSQL di server Linux, di belakang Nginx/HTTPS yang sudah melayani domain `skd.binpoin.my.id`.
 
+Untuk alur lengkap development, push ke GitHub, deploy service aplikasi, deploy landing page, dan verifikasi/rollback, lihat [`DEVELOPMENT_DEPLOY.md`](DEVELOPMENT_DEPLOY.md).
+
 1. Salin `.env.web.example` menjadi `.env` di server. Isi password PostgreSQL panjang dengan karakter alfanumerik dan gunakan nilai yang sama untuk `POSTGRES_PASSWORD` serta `POSTGRES_PASSWORD_URLENCODED`. Jangan commit `.env`.
 2. Tambahkan konfigurasi dari [`deploy/nginx-app.conf`](deploy/nginx-app.conf) ke server block HTTPS Nginx untuk domain tersebut. Uji dengan `nginx -t` lalu reload Nginx.
 3. Jalankan `./scripts/web-up.sh` dari root repository di server.

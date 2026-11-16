@@ -50,3 +50,7 @@ Bank soal dan materi pada `data/` didistribusikan terpisah di bawah izin yang di
 ## Catatan
 
 Aplikasi beta berjalan sebagai layanan lokal yang membuka browser bawaan, bukan jendela desktop native. Riwayat latihan disimpan pada komputer pengguna.
+
+## Development dan rilis
+
+Lihat [`DEVELOPMENT_DEPLOY.md`](DEVELOPMENT_DEPLOY.md) untuk alur branch, validasi, push melalui pull request, dan rilis desktop. Branch `main` belum memuat konfigurasi deploy VPS; panduan tersebut mencatat batasan ini agar perubahan tidak dipublikasikan memakai konfigurasi server yang belum direview di repo.

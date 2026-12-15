@@ -1,17 +1,30 @@
 import React from 'react';
 import {
+  Avatar,
+  Body1Strong,
+  Caption1,
+  Menu,
+  MenuDivider,
+  MenuItem,
+  MenuList,
+  MenuPopover,
+  MenuTrigger,
+  tokens,
+} from '@fluentui/react-components';
+import {
   BookOpen24Filled,
   BookOpen24Regular,
   History24Filled,
   History24Regular,
   Home24Filled,
   Home24Regular,
+  SignOut20Regular,
   TargetArrow24Filled,
   TargetArrow24Regular,
   WeatherMoon20Regular,
   WeatherSunny20Regular,
 } from '@fluentui/react-icons';
-import type { ViewName } from '../types';
+import type { AuthUser, ViewName } from '../types';
 
 export interface NavItemDef {
   value: ViewName;
@@ -30,20 +43,24 @@ export const NAV_ITEMS: NavItemDef[] = [
 interface AppNavbarProps {
   activeView: ViewName;
   themeMode: 'light' | 'dark';
+  user: AuthUser;
   onSelect: (next: ViewName) => void;
   onToggleTheme: () => void;
+  onLogout: () => void;
 }
 
 /**
- * Custom navigation architecture inspired by vps-control-pwa:
- * - Desktop (>768px): fixed 88px left Navigation Rail with pill icon indicators
+ * Custom navigation architecture:
+ * - Desktop (>768px): fixed 88px left Navigation Rail with pill icon indicators + theme & profile in footer
  * - Mobile (<=768px): floating frosted-glass capsule dock with spring sliding active pill
  */
 export const AppNavbar: React.FC<AppNavbarProps> = ({
   activeView,
   themeMode,
+  user,
   onSelect,
   onToggleTheme,
+  onLogout,
 }) => {
   const activeIndex = Math.max(
     0,
@@ -57,7 +74,7 @@ export const AppNavbar: React.FC<AppNavbarProps> = ({
         <button
           type="button"
           className="skd-rail-brand"
-          title="Simulasi SKD 2026 by Binpoin"
+          title="Simulasi SKD 2026 — Bintang Danuarta (binpoin.my.id)"
           aria-label="Beranda Simulasi SKD 2026"
           onClick={() => onSelect('home')}
         >
@@ -96,6 +113,39 @@ export const AppNavbar: React.FC<AppNavbarProps> = ({
           >
             {themeMode === 'dark' ? <WeatherSunny20Regular /> : <WeatherMoon20Regular />}
           </button>
+
+          <Menu positioning="after-bottom">
+            <MenuTrigger disableButtonEnhancement>
+              <button
+                type="button"
+                className="skd-rail-action"
+                aria-label={`Akun ${user.name}`}
+                title={`${user.name} (${user.role === 'google' ? user.email || 'Google' : 'Mode Tamu'})`}
+                style={{ padding: 0, overflow: 'hidden' }}
+              >
+                <Avatar
+                  name={user.name}
+                  image={user.avatar ? { src: user.avatar } : undefined}
+                  color="brand"
+                  size={32}
+                />
+              </button>
+            </MenuTrigger>
+            <MenuPopover>
+              <MenuList>
+                <div style={{ padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                  <Body1Strong block>{user.name}</Body1Strong>
+                  <Caption1 block style={{ color: tokens.colorNeutralForeground3 }}>
+                    {user.role === 'google' ? user.email || 'Akun Google' : 'Mode Tamu'}
+                  </Caption1>
+                </div>
+                <MenuDivider />
+                <MenuItem icon={<SignOut20Regular />} onClick={onLogout}>
+                  {user.role === 'guest' ? 'Ganti akun / Keluar' : 'Keluar'}
+                </MenuItem>
+              </MenuList>
+            </MenuPopover>
+          </Menu>
         </div>
       </aside>
 

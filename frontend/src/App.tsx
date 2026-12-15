@@ -12,7 +12,6 @@ import {
   DialogContent,
   DialogSurface,
   DialogTitle,
-  Link,
   Menu,
   MenuDivider,
   MenuItem,
@@ -95,17 +94,18 @@ const useStyles = makeStyles({
   },
   topbarInner: {
     width: '100%',
-    maxWidth: '1120px',
+    maxWidth: '1400px',
     margin: '0 auto',
-    padding: '8px 24px',
+    padding: '10px 32px',
     minHeight: '58px',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'space-between',
     gap: tokens.spacingHorizontalM,
     '@media (max-width: 768px)': {
-      padding: '8px 16px',
-      minHeight: '54px',
+      padding: '8px 14px',
+      minHeight: '52px',
+      gap: '8px',
     },
   },
   topbarIdentity: {
@@ -113,12 +113,27 @@ const useStyles = makeStyles({
     alignItems: 'center',
     gap: '10px',
     minWidth: 0,
+    flex: 1,
+  },
+  topbarTitleWrap: {
+    minWidth: 0,
+    overflow: 'hidden',
+  },
+  topbarSubtitle: {
+    color: tokens.colorNeutralForeground3,
+    whiteSpace: 'nowrap',
+    overflow: 'hidden',
+    textOverflow: 'ellipsis',
   },
   topbarActions: {
-    display: 'flex',
-    alignItems: 'center',
-    gap: '8px',
-    flexShrink: 0,
+    display: 'none',
+    '@media (max-width: 768px)': {
+      display: 'flex',
+      alignItems: 'center',
+      gap: '4px',
+      marginLeft: 'auto',
+      flexShrink: 0,
+    },
   },
   mobileBrandMark: {
     display: 'none',
@@ -154,12 +169,12 @@ const useStyles = makeStyles({
   main: {
     flex: 1,
     width: '100%',
-    maxWidth: '1120px',
+    maxWidth: '1400px',
     margin: '0 auto',
-    padding: '24px 24px 56px',
+    padding: '24px 32px 56px',
     minWidth: 0,
     '@media (max-width: 768px)': {
-      padding: '16px 16px 32px',
+      padding: '16px 14px calc(96px + env(safe-area-inset-bottom, 0px))',
     },
   },
   mainExam: {
@@ -168,32 +183,6 @@ const useStyles = makeStyles({
     maxWidth: '100%',
     padding: 0,
     minWidth: 0,
-  },
-  footer: {
-    borderTop: `1px solid ${tokens.colorNeutralStroke2}`,
-    backgroundColor: tokens.colorNeutralBackground1,
-    '@media (max-width: 768px)': {
-      paddingBottom: 'calc(86px + env(safe-area-inset-bottom, 0px))',
-    },
-  },
-  footerInner: {
-    width: '100%',
-    maxWidth: '1120px',
-    margin: '0 auto',
-    padding: '16px 24px',
-    display: 'flex',
-    flexWrap: 'wrap',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    gap: tokens.spacingHorizontalM,
-    '@media (max-width: 768px)': {
-      padding: '16px',
-    },
-  },
-  footerLinks: {
-    display: 'flex',
-    gap: tokens.spacingHorizontalM,
-    flexWrap: 'wrap',
   },
 });
 
@@ -422,8 +411,10 @@ export default function App({ themeMode, onToggleTheme }: AppProps) {
         <AppNavbar
           activeView={navTabValue}
           themeMode={themeMode}
+          user={user}
           onSelect={navigate}
           onToggleTheme={onToggleTheme}
+          onLogout={handleLogout}
         />
       )}
 
@@ -445,35 +436,36 @@ export default function App({ themeMode, onToggleTheme }: AppProps) {
                     <img className={styles.mobileBrandImg} src="./binpoin-logo.png" alt="" />
                   </span>
                 )}
-                <div>
+                <div className={styles.topbarTitleWrap}>
                   <Body1Strong block>{VIEW_TITLES[view]}</Body1Strong>
-                  <Caption2 block style={{ color: tokens.colorNeutralForeground3 }}>
-                    Simulasi SKD CPNS 2026 · by binpoin
+                  <Caption2 block className={styles.topbarSubtitle}>
+                    Simulasi SKD CPNS 2026 · Bintang Danuarta (binpoin.my.id)
                   </Caption2>
                 </div>
               </div>
 
               <div className={styles.topbarActions}>
-                <div className={styles.mobileThemeBtn}>
-                  <Tooltip
-                    content={themeMode === 'dark' ? 'Beralih ke tema terang' : 'Beralih ke tema gelap'}
-                    relationship="label"
-                  >
-                    <Button
-                      appearance="subtle"
-                      icon={themeMode === 'dark' ? <WeatherSunny20Regular /> : <WeatherMoon20Regular />}
-                      aria-label={themeMode === 'dark' ? 'Beralih ke tema terang' : 'Beralih ke tema gelap'}
-                      onClick={onToggleTheme}
-                    />
-                  </Tooltip>
-                </div>
+                <Tooltip
+                  content={themeMode === 'dark' ? 'Beralih ke tema terang' : 'Beralih ke tema gelap'}
+                  relationship="label"
+                >
+                  <Button
+                    appearance="subtle"
+                    size="small"
+                    icon={themeMode === 'dark' ? <WeatherSunny20Regular /> : <WeatherMoon20Regular />}
+                    aria-label={themeMode === 'dark' ? 'Beralih ke tema terang' : 'Beralih ke tema gelap'}
+                    onClick={onToggleTheme}
+                    style={{ minWidth: '36px', height: '36px', padding: 0 }}
+                  />
+                </Tooltip>
 
                 <Menu positioning="below-end">
                   <MenuTrigger disableButtonEnhancement>
                     <Button
                       appearance="subtle"
+                      size="small"
                       aria-label={`Akun ${user.name}`}
-                      style={{ padding: '4px 8px', gap: '8px' }}
+                      style={{ minWidth: '36px', height: '36px', padding: '2px' }}
                     >
                       <Avatar
                         name={user.name}
@@ -574,28 +566,6 @@ export default function App({ themeMode, onToggleTheme }: AppProps) {
             />
           )}
         </main>
-
-        {!isExam && (
-          <footer className={styles.footer}>
-            <div className={styles.footerInner}>
-              <Caption1 block style={{ color: tokens.colorNeutralForeground3 }}>
-                <b>Simulasi SKD adalah alat latihan mandiri.</b> Bukan situs resmi BKN dan tidak berafiliasi dengan
-                Badan Kepegawaian Negara.
-              </Caption1>
-              <div className={styles.footerLinks}>
-                <Link href="https://cat.bkn.go.id/" target="_blank" rel="noopener noreferrer">
-                  CAT BKN
-                </Link>
-                <Link href="https://sscasn.bkn.go.id/" target="_blank" rel="noopener noreferrer">
-                  SSCASN
-                </Link>
-                <Link href="https://www.bkn.go.id/" target="_blank" rel="noopener noreferrer">
-                  BKN
-                </Link>
-              </div>
-            </div>
-          </footer>
-        )}
       </div>
 
       <Dialog open={conflictMode !== null} onOpenChange={(_, d) => !d.open && setConflictMode(null)}>

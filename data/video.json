@@ -1,43 +1,263 @@
 {
   "TWK": [
-    { "id": "1MqHM7YcjJE", "judul": "TWK CPNS dan Kedinasan 2026: Pilar NKRI", "topik": "Pilar NKRI" },
-    { "id": "yP_Aw9miSXY", "judul": "TWK CPNS dan Kedinasan 2026: Implementasi Pancasila", "topik": "Pancasila" },
-    { "id": "hAuJsVp5e1U", "judul": "Soal TWK CPNS dan Kedinasan 2026 Part 1", "topik": "Latihan soal TWK" },
-    { "id": "QHgBt7PyFRk", "judul": "Soal Prediksi TWK CPNS 2026 Part 1", "topik": "Prediksi soal TWK" },
-    { "id": "2CZGR4do8AY", "judul": "Part 63 | Soal TWK Ini Pasti Keluar: Bahasa Indonesia", "topik": "Bahasa Indonesia" },
-    { "id": "4OsAbBE157o", "judul": "Soal TWK CPNS dan Kedinasan 2025: Materi TWK yang Pasti Keluar", "topik": "Materi inti TWK" },
-    { "id": "RBSZeYQWhdE", "judul": "Part 1 | Resmi! Bentuk Soal TWK, TIU, TKP SKD CPNS & Kedinasan", "topik": "Bentuk soal resmi" },
-    { "id": "a8qD-gRDudo", "judul": "Cara Mengerjakan Soal TWK dengan Mudah", "topik": "Strategi TWK" },
-    { "id": "iaZ2cwwz7ZI", "judul": "Fokus TWK #46: Bagaimana Cara Terbaik Belajar TWK CPNS?", "topik": "Strategi belajar" },
-    { "id": "JOdobwjcVts", "judul": "Part 2 | Catat Ini! 5 Soal TWK Pasti Keluar", "topik": "Prediksi soal TWK" },
-    { "id": "IeDzMaW6CXU", "judul": "Part 11 | Soal Ini Pasti Keluar: TWK Bahasa Indonesia", "topik": "Bahasa Indonesia" },
-    { "id": "Fj7z66_qPh4", "judul": "Fokus TWK #48: Materi & Soal TWK Pancasila Sila 1", "topik": "Pancasila" },
-    { "id": "Xiy3josa3OY", "judul": "Rumus Rahasia Soal TWK CPNS dan Kedinasan 2025", "topik": "Strategi TWK" },
-    { "id": "A1hRIlAkTiE", "judul": "TWK CPNS dan Kedinasan 2026: Perbedaan Sila ke-2 dan Sila ke-5", "topik": "Pancasila" }
+    {
+      "id": "1MqHM7YcjJE",
+      "judul": "TWK CPNS dan Kedinasan 2026: Pilar NKRI",
+      "topik": "Pilar NKRI"
+    },
+    {
+      "id": "yP_Aw9miSXY",
+      "judul": "TWK CPNS dan Kedinasan 2026: Implementasi Pancasila",
+      "topik": "Pancasila"
+    },
+    {
+      "id": "hAuJsVp5e1U",
+      "judul": "Soal TWK CPNS dan Kedinasan 2026 Part 1",
+      "topik": "Latihan soal TWK"
+    },
+    {
+      "id": "QHgBt7PyFRk",
+      "judul": "Soal Prediksi TWK CPNS 2026 Part 1",
+      "topik": "Prediksi soal TWK"
+    },
+    {
+      "id": "2CZGR4do8AY",
+      "judul": "Part 63 | Soal TWK Ini Pasti Keluar: Bahasa Indonesia",
+      "topik": "Bahasa Indonesia"
+    },
+    {
+      "id": "4OsAbBE157o",
+      "judul": "Soal TWK CPNS dan Kedinasan 2025: Materi TWK yang Pasti Keluar",
+      "topik": "Materi inti TWK"
+    },
+    {
+      "id": "RBSZeYQWhdE",
+      "judul": "Part 1 | Resmi! Bentuk Soal TWK, TIU, TKP SKD CPNS & Kedinasan",
+      "topik": "Bentuk soal resmi"
+    },
+    {
+      "id": "a8qD-gRDudo",
+      "judul": "Cara Mengerjakan Soal TWK dengan Mudah",
+      "topik": "Strategi TWK"
+    },
+    {
+      "id": "iaZ2cwwz7ZI",
+      "judul": "Fokus TWK #46: Bagaimana Cara Terbaik Belajar TWK CPNS?",
+      "topik": "Strategi belajar"
+    },
+    {
+      "id": "JOdobwjcVts",
+      "judul": "Part 2 | Catat Ini! 5 Soal TWK Pasti Keluar",
+      "topik": "Prediksi soal TWK"
+    },
+    {
+      "id": "IeDzMaW6CXU",
+      "judul": "Part 11 | Soal Ini Pasti Keluar: TWK Bahasa Indonesia",
+      "topik": "Bahasa Indonesia"
+    },
+    {
+      "id": "Fj7z66_qPh4",
+      "judul": "Fokus TWK #48: Materi & Soal TWK Pancasila Sila 1",
+      "topik": "Pancasila"
+    },
+    {
+      "id": "Xiy3josa3OY",
+      "judul": "Rumus Rahasia Soal TWK CPNS dan Kedinasan 2025",
+      "topik": "Strategi TWK"
+    },
+    {
+      "id": "A1hRIlAkTiE",
+      "judul": "TWK CPNS dan Kedinasan 2026: Perbedaan Sila ke-2 dan Sila ke-5",
+      "topik": "Pancasila"
+    },
+    {
+      "id": "eUE8zeodUAs",
+      "judul": "Rangkuman Materi TWK SKD CPNS 2026 dalam 7 menit",
+      "topik": "5 Pilar Kebangsaan"
+    },
+    {
+      "id": "V8bnagI1umY",
+      "judul": "TWK CPNS 2026 | Bela Negara Part 1 | 10 Soal + Pembahasan",
+      "topik": "Bela Negara"
+    },
+    {
+      "id": "A4CgUNINlaU",
+      "judul": "Bela Negara TWK CPNS 2026/2027: Dasar Hukum, 5 Nilai Dasar, dan Contoh Soal",
+      "topik": "UUD 1945 & Bela Negara"
+    },
+    {
+      "id": "3E3SkH7QlHs",
+      "judul": "TWK CPNS 2026 | Bhinneka Tunggal Ika dan NKRI Part 1 | 10 Soal + Pembahasan",
+      "topik": "Bhinneka Tunggal Ika"
+    },
+    {
+      "id": "4fCtXViv2PQ",
+      "judul": "TWK CPNS Bukan Hafalan! Cara Menjawab Soal Studi Kasus Integritas & Bela Negara",
+      "topik": "Integritas & Bela Negara"
+    },
+    {
+      "id": "-tSDTy9gRb0",
+      "judul": "Belajar Soal SKD CPNS 2026 dari Dasar-Part 4 (Pilar NKRI & Bhinneka Tunggal Ika)",
+      "topik": "NKRI & Bhinneka Tunggal Ika"
+    }
   ],
   "TIU": [
-    { "id": "BMGKlTW8veY", "judul": "Trik Cepat Soal TIU Pola Bilangan Tabel", "topik": "Pola bilangan" },
-    { "id": "Jhlb4lN6YKM", "judul": "Part 62 | Soal TIU Terbaru: Soal Cerita Perbandingan", "topik": "Perbandingan" },
-    { "id": "3UTDJvhnS8s", "judul": "Soal TIU CPNS dan Kedinasan 2026", "topik": "Latihan soal TIU" },
-    { "id": "T41n4ynxwzs", "judul": "Trik Cepat Ngerjain Soal TIU SKD CPNS 2025 (Jerome Polin & Billy)", "topik": "Strategi TIU" },
-    { "id": "j5jyAxjp_MU", "judul": "Soal TIU CPNS dan Kedinasan 2026 Part 2", "topik": "Latihan soal TIU" },
-    { "id": "bCDoV2dB3kc", "judul": "Soal TIU CPNS dan Kedinasan 2026: Analogi Kata dan Kalimat", "topik": "Analogi" },
-    { "id": "nTTU1qXgmVs", "judul": "Kumpulan Trik Cepat Soal TIU SKD CPNS Kedinasan 2025", "topik": "Strategi TIU" },
-    { "id": "f1-b-cilcRs", "judul": "Penting! Dasar-Dasar TIU yang Paling Banyak Digunakan di Tes CPNS", "topik": "Dasar TIU" },
-    { "id": "_Ez3NT7mh24", "judul": "Soal TIU CPNS dan Kedinasan 2026 Part 7: Pola Bilangan", "topik": "Pola bilangan" },
-    { "id": "Eau9uJJOH-c", "judul": "Soal TIU CPNS dan Kedinasan 2025: Analogi", "topik": "Analogi" },
-    { "id": "pGQP7T4QMa4", "judul": "Soal TIU Paling Menjebak: Memperkuat vs Memperlemah Argumen", "topik": "Silogisme & argumen" },
-    { "id": "kjadBvQMucI", "judul": "Soal CPNS TIU: Trik Cepat Pola Bilangan Tabel FR 2026 Part 117", "topik": "Pola bilangan" },
-    { "id": "GqBac28v86k", "judul": "Part 29 | Soal TIU HOTS Terbaru: Perbandingan Kuantitatif", "topik": "Perbandingan" },
-    { "id": "a_GKIp0E50g", "judul": "Cerdas CPNS #33: Trik Hitung Cepat Soal TIU CPNS 2026", "topik": "Hitung cepat" }
+    {
+      "id": "BMGKlTW8veY",
+      "judul": "Trik Cepat Soal TIU Pola Bilangan Tabel",
+      "topik": "Pola bilangan"
+    },
+    {
+      "id": "Jhlb4lN6YKM",
+      "judul": "Part 62 | Soal TIU Terbaru: Soal Cerita Perbandingan",
+      "topik": "Perbandingan"
+    },
+    {
+      "id": "3UTDJvhnS8s",
+      "judul": "Soal TIU CPNS dan Kedinasan 2026",
+      "topik": "Latihan soal TIU"
+    },
+    {
+      "id": "T41n4ynxwzs",
+      "judul": "Trik Cepat Ngerjain Soal TIU SKD CPNS 2025 (Jerome Polin & Billy)",
+      "topik": "Strategi TIU"
+    },
+    {
+      "id": "j5jyAxjp_MU",
+      "judul": "Soal TIU CPNS dan Kedinasan 2026 Part 2",
+      "topik": "Latihan soal TIU"
+    },
+    {
+      "id": "bCDoV2dB3kc",
+      "judul": "Soal TIU CPNS dan Kedinasan 2026: Analogi Kata dan Kalimat",
+      "topik": "Analogi"
+    },
+    {
+      "id": "nTTU1qXgmVs",
+      "judul": "Kumpulan Trik Cepat Soal TIU SKD CPNS Kedinasan 2025",
+      "topik": "Strategi TIU"
+    },
+    {
+      "id": "f1-b-cilcRs",
+      "judul": "Penting! Dasar-Dasar TIU yang Paling Banyak Digunakan di Tes CPNS",
+      "topik": "Dasar TIU"
+    },
+    {
+      "id": "_Ez3NT7mh24",
+      "judul": "Soal TIU CPNS dan Kedinasan 2026 Part 7: Pola Bilangan",
+      "topik": "Pola bilangan"
+    },
+    {
+      "id": "Eau9uJJOH-c",
+      "judul": "Soal TIU CPNS dan Kedinasan 2025: Analogi",
+      "topik": "Analogi"
+    },
+    {
+      "id": "pGQP7T4QMa4",
+      "judul": "Soal TIU Paling Menjebak: Memperkuat vs Memperlemah Argumen",
+      "topik": "Silogisme & argumen"
+    },
+    {
+      "id": "kjadBvQMucI",
+      "judul": "Soal CPNS TIU: Trik Cepat Pola Bilangan Tabel FR 2026 Part 117",
+      "topik": "Pola bilangan"
+    },
+    {
+      "id": "GqBac28v86k",
+      "judul": "Part 29 | Soal TIU HOTS Terbaru: Perbandingan Kuantitatif",
+      "topik": "Perbandingan"
+    },
+    {
+      "id": "a_GKIp0E50g",
+      "judul": "Cerdas CPNS #33: Trik Hitung Cepat Soal TIU CPNS 2026",
+      "topik": "Hitung cepat"
+    },
+    {
+      "id": "gbiD2Vr3tok",
+      "judul": "Bedah TIU SKD CPNS 2026",
+      "topik": "Kisi-kisi TIU 2026"
+    },
+    {
+      "id": "1keKc14XGNQ",
+      "judul": "10 MODEL SOAL FIGURAL PENALARAN MATRIKS KISI-KISI TERBARU TIU SKD CPNS 2026 2027",
+      "topik": "Penalaran Matriks"
+    },
+    {
+      "id": "S6WV-mfiE9M",
+      "judul": "PART 69 | SOAL FIGURAL TERBARU | TIU | PENALARAN MATRIKS | SKD CPNS & KEDINASAN 2026/2027",
+      "topik": "Figural & Matriks"
+    },
+    {
+      "id": "dc-PH__WACU",
+      "judul": "BEGINI TRIK MENGERJAKAN SOAL PENALARAN INDUKTIF YANG PANJANG | TIU VERBAL CPNS",
+      "topik": "Penalaran Induktif"
+    },
+    {
+      "id": "mQKK4RMJUUU",
+      "judul": "[3.11] 8 SOAL PENALARAN ANALITIS SKD TIU CPNS 2027",
+      "topik": "Penalaran Analitis"
+    }
   ],
   "TKP": [
-    { "id": "2X4_JH6ZRlk", "judul": "Part 3 | Bentuk Soal Asli Tes Karakteristik Pribadi (TKP)", "topik": "Bentuk soal asli" },
-    { "id": "Xz92Kc0tnsA", "judul": "Soal TKP CPNS dan Kedinasan 2026 Part 1", "topik": "Latihan soal TKP" },
-    { "id": "1KW-XXlFtHU", "judul": "Part 19 | Soal HOTS TKP: Profesionalisme", "topik": "Profesionalisme" },
-    { "id": "Gm9m3DJbCPM", "judul": "Fokus TKP CPNS #1: Materi dan Konsep TKP CPNS", "topik": "Konsep TKP" },
-    { "id": "C7eBOStdAn8", "judul": "Bahas FR TKP CPNS 2026: Latihan Wajib Sebelum Tes", "topik": "Fresh review TKP" },
-    { "id": "CQUbIQ3Z5Lo", "judul": "Serial TKP CPNS: Jejaring Kerja", "topik": "Jejaring kerja" },
-    { "id": "B71Ssmd_MhQ", "judul": "Belajar TKP CPNS 2026: Strategi Lolos Nilai Ambang Batas", "topik": "Strategi TKP" }
+    {
+      "id": "2X4_JH6ZRlk",
+      "judul": "Part 3 | Bentuk Soal Asli Tes Karakteristik Pribadi (TKP)",
+      "topik": "Bentuk soal asli"
+    },
+    {
+      "id": "Xz92Kc0tnsA",
+      "judul": "Soal TKP CPNS dan Kedinasan 2026 Part 1",
+      "topik": "Latihan soal TKP"
+    },
+    {
+      "id": "1KW-XXlFtHU",
+      "judul": "Part 19 | Soal HOTS TKP: Profesionalisme",
+      "topik": "Profesionalisme"
+    },
+    {
+      "id": "Gm9m3DJbCPM",
+      "judul": "Fokus TKP CPNS #1: Materi dan Konsep TKP CPNS",
+      "topik": "Konsep TKP"
+    },
+    {
+      "id": "C7eBOStdAn8",
+      "judul": "Bahas FR TKP CPNS 2026: Latihan Wajib Sebelum Tes",
+      "topik": "Fresh review TKP"
+    },
+    {
+      "id": "CQUbIQ3Z5Lo",
+      "judul": "Serial TKP CPNS: Jejaring Kerja",
+      "topik": "Jejaring kerja"
+    },
+    {
+      "id": "B71Ssmd_MhQ",
+      "judul": "Belajar TKP CPNS 2026: Strategi Lolos Nilai Ambang Batas",
+      "topik": "Strategi TKP"
+    },
+    {
+      "id": "9LA7OvlmIVk",
+      "judul": "PART 4. TKP Sosial Budaya SKD CPNS 2026: Cara Berpikir ASN dalam Mengelola Keberagaman.",
+      "topik": "Sosial Budaya"
+    },
+    {
+      "id": "EawcRNzso78",
+      "judul": "TKP CPNS 2026 | Sosial Budaya Part 1 | 10 Soal + Pembahasan",
+      "topik": "Sosial Budaya"
+    },
+    {
+      "id": "S7dQXuA07qg",
+      "judul": "TKP CPNS 2026 | TIK dan Anti-Radikalisme Part 1 | 10 Soal + Pembahasan",
+      "topik": "Adaptasi TIK & Anti Radikalisme"
+    },
+    {
+      "id": "Df9iqBTv0ss",
+      "judul": "TKP Anti Radikalisme CPNS 2026/2027: Cara Pilih Jawaban Skor 5 + Contoh Soal",
+      "topik": "Anti Radikalisme"
+    },
+    {
+      "id": "MNz2KSX2otg",
+      "judul": "TKP CPNS 2026 | Pelayanan Publik Part 1 | 10 Soal + Pembahasan",
+      "topik": "Pelayanan Publik"
+    }
   ]
 }

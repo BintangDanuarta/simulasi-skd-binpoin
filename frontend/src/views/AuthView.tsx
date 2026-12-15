@@ -18,6 +18,7 @@ import {
   tokens,
 } from '@fluentui/react-components';
 import {
+  ArrowLeft20Regular,
   Person20Regular,
   WeatherMoon20Regular,
   WeatherSunny20Regular,
@@ -52,6 +53,12 @@ const useStyles = makeStyles({
     padding: '24px 16px',
     backgroundColor: tokens.colorNeutralBackground2,
     position: 'relative',
+  },
+  backCorner: {
+    position: 'fixed',
+    top: '16px',
+    left: '16px',
+    zIndex: 10,
   },
   themeCorner: {
     position: 'fixed',
@@ -247,6 +254,17 @@ export const AuthView: React.FC<AuthViewProps> = ({
 
   return (
     <div className={styles.page}>
+      <div className={styles.backCorner}>
+        <Button
+          as="a"
+          href="/"
+          appearance="subtle"
+          icon={<ArrowLeft20Regular />}
+        >
+          Beranda
+        </Button>
+      </div>
+
       <div className={styles.themeCorner}>
         <Tooltip
           content={themeMode === 'dark' ? 'Beralih ke tema terang' : 'Beralih ke tema gelap'}
@@ -272,7 +290,7 @@ export const AuthView: React.FC<AuthViewProps> = ({
                 Simulasi SKD 2026
               </Title2>
               <Caption1 block style={{ color: tokens.colorNeutralForeground3 }}>
-                by binpoin
+                Bintang Danuarta (binpoin.my.id)
               </Caption1>
             </div>
           </div>

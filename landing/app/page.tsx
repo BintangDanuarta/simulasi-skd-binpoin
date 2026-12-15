@@ -114,7 +114,7 @@ export default function LandingPage() {
     <FluentLandingProvider>
       <main
         className="min-h-screen bg-[#fefdfd] text-[#1a181a]"
-        style={{ fontFamily: ''Instrument Sans', ui-sans-serif, system-ui, sans-serif' }}
+        style={{ fontFamily: '"Instrument Sans", ui-sans-serif, system-ui, sans-serif' }}
       >
         <a
           href="#konten"
@@ -295,7 +295,7 @@ export default function LandingPage() {
 
                 <h1
                   className="max-w-[620px] text-[clamp(3.1rem,7vw,6.2rem)] font-medium leading-[0.95] tracking-[-0.055em]"
-                  style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                  style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                 >
                   Belajar terarah.
                   <br />
@@ -406,7 +406,7 @@ export default function LandingPage() {
                   <h2
                     id="fitur-title"
                     className="mt-3 max-w-3xl text-4xl font-medium leading-[1.02] tracking-[-0.045em] sm:text-5xl"
-                    style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                    style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                   >
                     Belajar topik, berlatih, lalu tinjau hasilnya.
                   </h2>
@@ -424,7 +424,7 @@ export default function LandingPage() {
                   </p>
                   <h3
                     className="mt-4 text-3xl font-medium tracking-tight"
-                    style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                    style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                   >
                     Pilih topik yang ingin dipelajari.
                   </h3>
@@ -465,7 +465,7 @@ export default function LandingPage() {
                   </p>
                   <h3
                     className="mt-4 text-3xl font-medium tracking-tight"
-                    style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                    style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                   >
                     Kerjakan 110 soal dalam tampilan ujian asli.
                   </h3>
@@ -496,7 +496,7 @@ export default function LandingPage() {
                   </p>
                   <h3
                     className="mt-4 text-3xl font-medium tracking-tight"
-                    style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                    style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                   >
                     Evaluasi passing grade dan pembahasan per nomor.
                   </h3>
@@ -537,7 +537,7 @@ export default function LandingPage() {
                   </p>
                   <h3
                     className="mt-4 text-3xl font-medium tracking-tight"
-                    style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                    style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                   >
                     Pantau perkembangan belajarmu dari beranda.
                   </h3>
@@ -572,7 +572,7 @@ export default function LandingPage() {
                 <h2
                   id="alur-title"
                   className="mt-3 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
-                  style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                  style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                 >
                   Mulai dari bagian yang kamu perlukan.
                 </h2>
@@ -608,7 +608,7 @@ export default function LandingPage() {
                 <h2
                   id="faq-title"
                   className="mt-3 max-w-md text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl"
-                  style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                  style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                 >
                   Sebelum mulai latihan.
                 </h2>
@@ -654,7 +654,7 @@ export default function LandingPage() {
                 <h2
                   id="mulai-title"
                   className="mt-3 text-4xl font-medium leading-[1.02] tracking-[-0.045em] sm:text-6xl"
-                  style={{ fontFamily: ''Host Grotesk', ui-sans-serif, system-ui, sans-serif' }}
+                  style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}
                 >
                   Buka materi. Kerjakan latihan.
                 </h2>

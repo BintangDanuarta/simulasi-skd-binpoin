@@ -8,7 +8,6 @@ import {
   AccordionHeader,
   AccordionItem,
   AccordionPanel,
-  Badge,
   Button,
 } from '@fluentui/react-components';
 import {
@@ -272,27 +271,6 @@ export default function LandingPage() {
           <section id="awal" className="scroll-mt-20 bg-[#141314] text-[#fcfcfd]">
             <div className="mx-auto grid max-w-[1440px] gap-12 px-6 pb-16 pt-14 sm:px-10 sm:pb-20 sm:pt-20 lg:grid-cols-[0.88fr_1.12fr] lg:items-center lg:gap-14 lg:px-12 lg:py-24">
               <div className="max-w-[590px]">
-                <div className="mb-6">
-                  <Badge
-                    appearance="tint"
-                    color="brand"
-                    shape="rounded"
-                    size="large"
-                    style={{
-                      backgroundColor: 'rgba(20, 122, 80, 0.22)',
-                      color: '#B5ECD3',
-                      border: '1px solid rgba(106, 212, 167, 0.35)',
-                      padding: '5px 12px',
-                      fontWeight: 600,
-                      letterSpacing: '0.06em',
-                      textTransform: 'uppercase',
-                      fontSize: '11px',
-                    }}
-                  >
-                    Ruang Belajar SKD CPNS 2026
-                  </Badge>
-                </div>
-
                 <h1
                   className="max-w-[620px] text-[clamp(3.1rem,7vw,6.2rem)] font-medium leading-[0.95] tracking-[-0.055em]"
                   style={{ fontFamily: '"Host Grotesk", ui-sans-serif, system-ui, sans-serif' }}

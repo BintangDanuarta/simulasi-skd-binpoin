@@ -980,16 +980,7 @@ async fn main() {
         .filter(|s| !s.is_empty() && s != "/");
 
     let app = if let Some(prefix) = base_path {
-        let slash = format!("{prefix}/");
-        Router::new()
-            .route(
-                &prefix,
-                get(move || {
-                    let target = slash.clone();
-                    async move { axum::response::Redirect::permanent(&target) }
-                }),
-            )
-            .nest(&prefix, inner)
+        Router::new().nest(&prefix, inner)
     } else {
         inner
     };

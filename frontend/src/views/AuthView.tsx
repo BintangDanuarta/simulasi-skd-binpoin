@@ -128,10 +128,16 @@ const useStyles = makeStyles({
     },
   },
   gsiHost: {
-    width: '100%',
+    width: 'fit-content',
+    maxWidth: '100%',
+    margin: '0 auto',
     display: 'flex',
     justifyContent: 'center',
+    alignItems: 'center',
     minHeight: '44px',
+    borderRadius: '9999px',
+    overflow: 'hidden',
+    colorScheme: 'light',
   },
   guestForm: {
     display: 'flex',

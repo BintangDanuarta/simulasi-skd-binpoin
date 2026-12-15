@@ -118,7 +118,7 @@ export default function LandingPage() {
       >
         <a
           href="#konten"
-          className="sr-only z-[60] rounded-md bg-white p-3 text-[#1a181a] focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:outline-2 focus:outline-[#0054d0]"
+          className="sr-only z-[60] rounded-md bg-white p-3 text-[#1a181a] focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:outline-2 focus:outline-[#106642]"
         >
           Langsung ke konten
         </a>
@@ -159,13 +159,13 @@ export default function LandingPage() {
               }`}
               aria-label="Navigasi utama"
             >
-              <a className="underline-offset-4 hover:text-[#0154d0] hover:underline" href="#fitur">
+              <a className="underline-offset-4 hover:text-[#106642] hover:underline" href="#fitur">
                 Fitur
               </a>
-              <a className="underline-offset-4 hover:text-[#0154d0] hover:underline" href="#alur">
+              <a className="underline-offset-4 hover:text-[#106642] hover:underline" href="#alur">
                 Alur belajar
               </a>
-              <a className="underline-offset-4 hover:text-[#0154d0] hover:underline" href="#faq">
+              <a className="underline-offset-4 hover:text-[#106642] hover:underline" href="#faq">
                 Pertanyaan umum
               </a>
             </nav>
@@ -279,9 +279,9 @@ export default function LandingPage() {
                     shape="rounded"
                     size="large"
                     style={{
-                      backgroundColor: 'rgba(1, 84, 208, 0.22)',
-                      color: '#cfe3fc',
-                      border: '1px solid rgba(114, 165, 240, 0.35)',
+                      backgroundColor: 'rgba(20, 122, 80, 0.22)',
+                      color: '#B5ECD3',
+                      border: '1px solid rgba(106, 212, 167, 0.35)',
                       padding: '5px 12px',
                       fontWeight: 600,
                       letterSpacing: '0.06em',
@@ -439,7 +439,7 @@ export default function LandingPage() {
                       appearance="subtle"
                       icon={<ArrowRight16Regular />}
                       iconPosition="after"
-                      style={{ paddingLeft: 0, fontWeight: 700, color: '#0154d0' }}
+                      style={{ paddingLeft: 0, fontWeight: 700, color: '#106642' }}
                     >
                       Buka materi belajar
                     </Button>
@@ -480,7 +480,7 @@ export default function LandingPage() {
                       appearance="subtle"
                       icon={<ArrowRight16Regular />}
                       iconPosition="after"
-                      style={{ paddingLeft: 0, fontWeight: 700, color: '#0154d0' }}
+                      style={{ paddingLeft: 0, fontWeight: 700, color: '#106642' }}
                     >
                       Mulai simulasi
                     </Button>
@@ -511,7 +511,7 @@ export default function LandingPage() {
                       appearance="subtle"
                       icon={<ArrowRight16Regular />}
                       iconPosition="after"
-                      style={{ paddingLeft: 0, fontWeight: 700, color: '#0154d0' }}
+                      style={{ paddingLeft: 0, fontWeight: 700, color: '#106642' }}
                     >
                       Coba hitung skor Anda
                     </Button>
@@ -552,7 +552,7 @@ export default function LandingPage() {
                       appearance="subtle"
                       icon={<ArrowRight16Regular />}
                       iconPosition="after"
-                      style={{ paddingLeft: 0, fontWeight: 700, color: '#0154d0' }}
+                      style={{ paddingLeft: 0, fontWeight: 700, color: '#106642' }}
                     >
                       Masuk ke beranda
                     </Button>

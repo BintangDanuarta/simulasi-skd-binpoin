@@ -8,53 +8,53 @@ import {
   type Theme,
 } from '@fluentui/react-components';
 
-const binpoinRoyalBrand: BrandVariants = {
-  10: '#011230',
-  20: '#011f52',
-  30: '#012c73',
-  40: '#013b94',
-  50: '#0148b2',
-  60: '#0154d0',
-  70: '#1a68db',
-  80: '#357ce3',
-  90: '#5390ea',
-  100: '#72a5f0',
-  110: '#92bbf5',
-  120: '#b1d0f9',
-  130: '#cfe3fc',
-  140: '#e2eefd',
-  150: '#eef5fe',
-  160: '#f7faff',
+const binpoinEmeraldBrand: BrandVariants = {
+  10: '#041A10',
+  20: '#072B1B',
+  30: '#0A3E27',
+  40: '#0D5234',
+  50: '#106642',
+  60: '#147A50',
+  70: '#188F5E',
+  80: '#1FA36D',
+  90: '#2DB67D',
+  100: '#47C691',
+  110: '#6AD4A7',
+  120: '#8FE0BD',
+  130: '#B5ECD3',
+  140: '#D6F5E7',
+  150: '#EAFBF3',
+  160: '#F5FDF9',
 };
 
-const baseLight = createLightTheme(binpoinRoyalBrand);
+const baseLight = createLightTheme(binpoinEmeraldBrand);
 
 const binpoinLandingTheme: Theme = {
   ...baseLight,
-  colorBrandBackground: '#0154d0',
-  colorBrandBackgroundHover: '#013b94',
-  colorBrandBackgroundPressed: '#012c73',
-  colorBrandBackground2: '#e8f0fa',
-  colorBrandForeground1: '#0154d0',
-  colorBrandForeground2: '#013b94',
-  colorBrandForegroundLink: '#0154d0',
-  colorBrandForegroundLinkHover: '#013b94',
-  colorBrandStroke1: '#0154d0',
+  colorBrandBackground: '#106642',
+  colorBrandBackgroundHover: '#0D5234',
+  colorBrandBackgroundPressed: '#0A3E27',
+  colorBrandBackground2: '#EAFBF3',
+  colorBrandForeground1: '#106642',
+  colorBrandForeground2: '#0D5234',
+  colorBrandForegroundLink: '#106642',
+  colorBrandForegroundLinkHover: '#0D5234',
+  colorBrandStroke1: '#106642',
   colorNeutralBackground1: '#ffffff',
-  colorNeutralBackground1Hover: '#f8f5ee',
-  colorNeutralBackground2: '#fbf9f5',
-  colorNeutralBackground3: '#f5f1e8',
-  colorNeutralForeground1: '#181512',
-  colorNeutralForeground2: '#625c52',
-  colorNeutralForeground3: '#7a7266',
-  colorNeutralStroke1: '#e6e0d4',
-  colorNeutralStroke2: '#eee9df',
+  colorNeutralBackground1Hover: '#f4f6f5',
+  colorNeutralBackground2: '#f7f8f7',
+  colorNeutralBackground3: '#eef1ef',
+  colorNeutralForeground1: '#1a181a',
+  colorNeutralForeground2: '#464646',
+  colorNeutralForeground3: '#5d5d5d',
+  colorNeutralStroke1: '#d5d1d1',
+  colorNeutralStroke2: '#e3e0e0',
   borderRadiusSmall: '6px',
   borderRadiusMedium: '10px',
   borderRadiusLarge: '14px',
   borderRadiusXLarge: '18px',
   fontFamilyBase:
-    'ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+    '"Instrument Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
 };
 
 export default function FluentLandingProvider({
@@ -65,7 +65,7 @@ export default function FluentLandingProvider({
   return (
     <FluentProvider
       theme={binpoinLandingTheme}
-      style={{ backgroundColor: '#fbf9f5', color: '#181512' }}
+      style={{ backgroundColor: '#141314', color: '#1a181a' }}
     >
       {children}
     </FluentProvider>

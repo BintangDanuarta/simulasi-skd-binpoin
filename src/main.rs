@@ -908,8 +908,45 @@ fn muat_video() -> serde_json::Value {
         .unwrap_or_else(|| serde_json::json!({ "TWK": [], "TIU": [], "TKP": [] }))
 }
 
+fn load_dotenv_map() -> HashMap<String, String> {
+    let mut map = HashMap::new();
+    let mut candidates = vec![PathBuf::from(".env")];
+    if let Ok(exe) = std::env::current_exe() {
+        if let Some(dir) = exe.parent() {
+            candidates.push(dir.join(".env"));
+        }
+    }
+    for path in candidates {
+        let Ok(content) = fs::read_to_string(&path) else {
+            continue;
+        };
+        for raw_line in content.lines() {
+            let line = raw_line.trim();
+            if line.is_empty() || line.starts_with('#') {
+                continue;
+            }
+            let line = line.strip_prefix("export ").unwrap_or(line);
+            if let Some((k, v)) = line.split_once('=') {
+                let key = k.trim();
+                let mut val = v.trim();
+                if (val.starts_with('"') && val.ends_with('"') && val.len() >= 2)
+                    || (val.starts_with('\'') && val.ends_with('\'') && val.len() >= 2)
+                {
+                    val = &val[1..val.len() - 1];
+                }
+                if !key.is_empty() && !map.contains_key(key) {
+                    map.insert(key.to_string(), val.to_string());
+                }
+            }
+        }
+        break;
+    }
+    map
+}
+
 #[tokio::main]
 async fn main() {
+    let dotenv = load_dotenv_map();
     let soal = muat_soal();
     let materi = muat_materi();
     let video = muat_video();
@@ -929,6 +966,7 @@ async fn main() {
     let sessions = muat_sessions(&sessions_path);
     let google_client_id = std::env::var("GOOGLE_CLIENT_ID")
         .ok()
+        .or_else(|| dotenv.get("GOOGLE_CLIENT_ID").cloned())
         .map(|s| s.trim().to_string())
         .filter(|s| !s.is_empty());
     println!(
@@ -980,7 +1018,10 @@ async fn main() {
         .filter(|s| !s.is_empty() && s != "/");
 
     let app = if let Some(prefix) = base_path {
-        Router::new().nest(&prefix, inner)
+        let with_slash = format!("{prefix}/");
+        Router::new()
+            .route(&with_slash, get(hal_utama))
+            .nest(&prefix, inner)
     } else {
         inner
     };
@@ -1216,9 +1257,11 @@ async fn api_auth_google(
         )
             .into_response();
     };
+    let iss = claims.get("iss").and_then(|v| v.as_str()).unwrap_or("");
+    let iss_ok = iss == "https://accounts.google.com" || iss == "accounts.google.com";
     let aud = claims.get("aud").and_then(|v| v.as_str()).unwrap_or("");
     let exp = claims.get("exp").and_then(|v| v.as_u64()).unwrap_or(0);
-    if aud != expected_aud || exp <= now() {
+    if !iss_ok || aud != expected_aud || exp <= now() {
         return (
             StatusCode::UNAUTHORIZED,
             Json(serde_json::json!({ "error": "Sesi token Google tidak cocok atau sudah kedaluwarsa." })),

@@ -1,11 +1,10 @@
 [package]
 name = "simulasi-skd-binpoin"
-version = "0.1.0-beta.1"
+version = "0.2.0-beta.1"
 default-run = "simulasi-skd-binpoin"
 authors = ["Binpoin"]
-description = "Simulasi SKD by Binpoin"
+description = "Simulasi SKD CPNS 2026 by Binpoin"
 license = "Proprietary"
-
 edition = "2024"
 
 [dependencies]

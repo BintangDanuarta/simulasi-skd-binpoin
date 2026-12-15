@@ -33,6 +33,12 @@ jobs:
           else
             echo "version=0.1.0-beta.3" >> "$GITHUB_OUTPUT"
           fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - name: Install frontend dependencies
+        run: npm ci
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
@@ -44,14 +50,15 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          cargo build --release --locked --target "${{ matrix.target }}"
+          npm run build
+          cargo build --release --target "${{ matrix.target }}"
           $version = '${{ steps.version.outputs.version }}'
           $app = "simulasi-skd-binpoin-$version-${{ matrix.target }}"
           $stage = "release/$app"
           New-Item -ItemType Directory -Force "$stage/data", "$stage/static" | Out-Null
           Copy-Item "target/${{ matrix.target }}/release/simulasi-skd-binpoin.exe" "$stage/"
           Copy-Item data/questions.json, data/materi.json, data/video.json "$stage/data/"
-          Copy-Item static/app.js, static/index.html, static/style.css, static/binpoin-logo.png "$stage/static/"
+          Copy-Item -Recurse -Force static/* "$stage/static/"
           Copy-Item README.md "$stage/README.txt"
           "Simulasi SKD by Binpoin — Beta $version`n`nJalankan executable di folder ini. Riwayat disimpan lokal di profil pengguna." | Set-Content "$stage/README.txt"
           "@echo off`ncd /d `"%~dp0`"`nstart `"`" `"%~dp0simulasi-skd-binpoin.exe`"" | Set-Content "$stage/Simulasi SKD by Binpoin.bat"

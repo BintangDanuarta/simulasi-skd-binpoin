@@ -2,20 +2,63 @@
  {
   "id": "TWK-01",
   "kat": "TWK",
-  "modul": "Pancasila",
-  "sub": "Pancasila",
-  "judul": "Pancasila: Dasar, Fungsi, dan Nilai",
-  "ringkas": "Dasar negara, kedudukan hukum, dan nilai setiap sila.",
-  "html": "<p>Pancasila adalah dasar negara sekaligus pandangan hidup bangsa. Nama \"Pancasila\" berasal dari bahasa Sanskerta: <em>panca</em> (lima) dan <em>sila</em> (prinsip/dasar), sehingga berarti lima dasar.</p>\n<h2>Kedudukan dan Fungsi</h2>\n<ul><li>Dasar negara: landasan penyelenggaraan negara.</li><li>Pandangan hidup bangsa: pedoman bersikap sehari-hari.</li><li>Ideologi nasional: pemersatu keberagaman.</li><li>Sumber dari segala sumber hukum.</li></ul>\n<h2>Lima Sila dan Nilai Intinya</h2>\n<table><thead><tr><th>Sila</th><th>Bunyi</th><th>Nilai Utama</th></tr></thead><tbody><tr><td>1</td><td>Ketuhanan Yang Maha Esa</td><td>Toleransi, kebebasan beragama</td></tr><tr><td>2</td><td>Kemanusiaan yang adil dan beradab</td><td>Martabat dan keadilan antarmanusia</td></tr><tr><td>3</td><td>Persatuan Indonesia</td><td>Nasionalisme, cinta tanah air</td></tr><tr><td>4</td><td>Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan</td><td>Musyawarah, demokrasi</td></tr><tr><td>5</td><td>Keadilan sosial bagi seluruh rakyat Indonesia</td><td>Keadilan, gotong royong</td></tr></tbody></table>\n<p class=\"tip\">Rumus cepat: Sila 1 → agama/toleransi; Sila 2 → martabat manusia; Sila 3 → bangsa/persatuan; Sila 4 → musyawarah/pemilu; Sila 5 → keadilan/kesejahteraan.</p>",
+  "modul": "Nasionalisme",
+  "sub": "Nasionalisme",
+  "judul": "Nasionalisme, Identitas Nasional, dan Pergerakan",
+  "ringkas": "Memahami, menghayati, dan mengaktualisasikan cinta tanah air serta persatuan bangsa.",
+  "html": "<p>Sesuai <b>KepmenPAN-RB No. 674 Tahun 2026</b>, materi <b>Nasionalisme</b> mengukur kemampuan memahami, menghayati, dan mengaktualisasikan nilai cinta tanah air, kesadaran berbangsa dan bernegara, penghargaan terhadap keberagaman, serta komitmen menjaga persatuan demi mewujudkan cita-cita nasional dengan mempertahankan identitas nasional.</p>\n<h2>Tonggak Pergerakan Nasional</h2>\n<ul>\n<li><b>20 Mei 1908 — Budi Utomo:</b> awal kebangkitan nasional terorganisasi (dr. Sutomo &amp; dr. Wahidin Sudirohusodo).</li>\n<li><b>28 Oktober 1928 — Sumpah Pemuda:</b> ikrar satu tanah air, satu bangsa, dan menjunjung bahasa persatuan Indonesia.</li>\n<li><b>17 Agustus 1945 — Proklamasi Kemerdekaan:</b> puncak perjuangan menuju negara berdaulat.</li>\n</ul>\n<h2>Sikap yang Harus Dihindari</h2>\n<ul>\n<li><b>Chauvinisme:</b> nasionalisme sempit yang menganggap bangsa sendiri paling unggul dan merendahkan bangsa lain.</li>\n<li><b>Etnosentrisme &amp; Primordialisme berlebihan:</b> menilai budaya lain dengan standar kelompok sendiri hingga memecah persatuan.</li>\n</ul>\n<p class=\"tip\">Kunci soal TWK Nasionalisme 2026: pilih tindakan nyata yang memperkuat persatuan, menghargai keberagaman, dan bangga menggunakan karya dalam negeri tanpa merendahkan bangsa lain.</p>",
+  "video": [
+   {
+    "id": "4OsAbBE157o",
+    "judul": "Materi TWK CPNS yang Pasti Keluar",
+    "topik": "Nasionalisme"
+   }
+  ]
+ },
+ {
+  "id": "TWK-02",
+  "kat": "TWK",
+  "modul": "Integritas",
+  "sub": "Integritas",
+  "judul": "Nilai Integritas, Kejujuran, dan Anti Korupsi ASN",
+  "ringkas": "Keselarasan pikiran, perkataan, sikap, dan tindakan berdasarkan kejujuran dan moral.",
+  "html": "<p><b>Integritas</b> mengukur kemampuan memahami dan menerapkan keselarasan antara pikiran, perkataan, sikap, dan tindakan berdasarkan prinsip kejujuran, tanggung jawab, konsistensi, keteguhan moral, serta komitmen terhadap kepentingan bangsa dan negara.</p>\n<h2>9 Nilai Dasar Integritas (KPK)</h2>\n<ul>\n<li><b>Inti:</b> Jujur, Disiplin, Tanggung Jawab.</li>\n<li><b>Etos Kerja:</b> Mandiri, Kerja Keras, Sederhana.</li>\n<li><b>Sikap:</b> Berani, Peduli, Adil.</li>\n</ul>\n<h2>Praktik Integritas ASN</h2>\n<ul>\n<li>Menolak segala bentuk suap, pungutan liar, dan gratifikasi yang berhubungan dengan jabatan.</li>\n<li>Menjaga netralitas ASN dari politik praktis dan konflik kepentingan (UU No. 20 Tahun 2023 tentang ASN).</li>\n<li>Melaporkan penyimpangan melalui mekanisme resmi secara akuntabel.</li>\n</ul>\n<p class=\"tip\">Jika soal menyajikan dilema jabatan/fasilitas, pilih opsi yang selaras antara aturan, kejujuran, dan kepentingan publik meskipun ada tekanan pribadi.</p>",
+  "video": [
+   {
+    "id": "a8qD-gRDudo",
+    "judul": "Cara Mengerjakan Soal TWK dengan Mudah",
+    "topik": "Integritas"
+   }
+  ]
+ },
+ {
+  "id": "TWK-03",
+  "kat": "TWK",
+  "modul": "Bela Negara",
+  "sub": "Bela Negara",
+  "judul": "Nilai Dasar Bela Negara dan Sishankamrata",
+  "ringkas": "Kesadaran berkorban, kemampuan awal bela negara, serta menjaga kedaulatan dan keutuhan NKRI.",
+  "html": "<p><b>Bela Negara</b> mengukur kemampuan memahami dan mengaktualisasikan 5 nilai dasar bela negara sesuai peran, tanggung jawab, dan peraturan perundang-undangan demi menjaga kedaulatan negara, keutuhan wilayah, dan keselamatan bangsa.</p>\n<h2>Lima Nilai Dasar Bela Negara</h2>\n<ol>\n<li>Cinta tanah air.</li>\n<li>Sadar berbangsa dan bernegara.</li>\n<li>Setia pada Pancasila sebagai ideologi negara.</li>\n<li>Rela berkorban untuk bangsa dan negara.</li>\n<li>Memiliki kemampuan awal bela negara (jasmani, mental, dan profesional sesuai profesi).</li>\n</ol>\n<h2>Landasan Konstitusional &amp; Sishankamrata</h2>\n<ul>\n<li><b>Pasal 27 ayat (3) UUD 1945:</b> Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.</li>\n<li><b>Pasal 30 ayat (1)–(2) UUD 1945:</b> Pertahanan dan keamanan melalui Sistem Pertahanan dan Keamanan Rakyat Semesta (TNI &amp; Polri sebagai kekuatan utama, rakyat sebagai kekuatan pendukung).</li>\n<li><b>Ancaman non-militer:</b> hoaks, radikalisme, kejahatan siber, narkoba, korupsi, dan perpecahan sosial.</li>\n</ul>",
+  "video": [
+   {
+    "id": "1MqHM7YcjJE",
+    "judul": "TWK CPNS 2026: Pilar NKRI & Bela Negara",
+    "topik": "Bela Negara"
+   }
+  ]
+ },
+ {
+  "id": "TWK-04",
+  "kat": "TWK",
+  "modul": "Empat Konsensus Kebangsaan",
+  "sub": "Empat Konsensus Kebangsaan",
+  "judul": "Pancasila sebagai Dasar dan Ideologi Negara",
+  "ringkas": "Kedudukan, fungsi, nilai sila 1–5, dan pengamalan Pancasila dalam kehidupan bernegara.",
+  "html": "<p>Dalam <b>KepmenPAN-RB No. 674 Tahun 2026</b>, istilah <b>Empat Konsensus Kebangsaan</b> mencakup empat fondasi utama: <b>Pancasila</b>, <b>UUD NRI 1945</b>, <b>NKRI</b>, dan <b>Bhinneka Tunggal Ika</b>.</p>\n<h2>Sila dan Inti Pengamalan</h2>\n<table><thead><tr><th>Sila</th><th>Nilai Pokok</th><th>Contoh Pengamalan</th></tr></thead><tbody>\n<tr><td>1</td><td>Ketuhanan</td><td>Toleransi beragama, tidak memaksakan keyakinan</td></tr>\n<tr><td>2</td><td>Kemanusiaan</td><td>Menjunjung HAM, kesetaraan martabat, empati</td></tr>\n<tr><td>3</td><td>Persatuan</td><td>Cinta tanah air, menempatkan kepentingan bangsa di atas golongan</td></tr>\n<tr><td>4</td><td>Kerakyatan</td><td>Musyawarah mufakat, menghargai hasil keputusan bersama</td></tr>\n<tr><td>5</td><td>Keadilan Sosial</td><td>Gotong royong, tidak boros, menjaga hak dan keseimbangan sosial</td></tr>\n</tbody></table>\n<p class=\"tip\">Bedakan Sila ke-2 (hubungan kemanusiaan/HAM antarindividu) dengan Sila ke-5 (keadilan sosial, pemerataan kesejahteraan, keseimbangan hak &amp; kewajiban bersama).</p>",
   "video": [
    {
     "id": "yP_Aw9miSXY",
-    "judul": "TWK: Implementasi Pancasila",
-    "topik": "Pancasila"
-   },
-   {
-    "id": "Fj7z66_qPh4",
-    "judul": "Fokus TWK: Materi & Soal Pancasila Sila 1",
+    "judul": "TWK CPNS 2026: Implementasi Pancasila",
     "topik": "Pancasila"
    },
    {
@@ -26,628 +69,283 @@
   ]
  },
  {
-  "id": "TWK-02",
-  "kat": "TWK",
-  "modul": "Pancasila",
-  "sub": "Pancasila",
-  "judul": "Pengamalan Pancasila dalam Kehidupan",
-  "ringkas": "Butir-butir pengamalan dan contoh sikap tiap sila.",
-  "html": "<p>Soal TWK sering meminta kamu memilih contoh perilaku yang sesuai sila tertentu.</p>\n<h2>Contoh Pengamalan per Sila</h2>\n<table><thead><tr><th>Sila</th><th>Contoh Sikap</th></tr></thead><tbody><tr><td>1</td><td>Beribadah sesuai keyakinan; menghormati perayaan agama lain.</td></tr><tr><td>2</td><td>Menolong korban bencana tanpa memandang suku.</td></tr><tr><td>3</td><td>Membeli produk dalam negeri; bangga berbahasa Indonesia.</td></tr><tr><td>4</td><td>Mengutamakan musyawarah; menerima keputusan bersama.</td></tr><tr><td>5</td><td>Membayar iuran gotong royong; bersikap adil.</td></tr></tbody></table>\n<p class=\"tip\">Cari kata kunci pada soal: ibadah → sila 1; sesama manusia → sila 2; bangsa/negara → sila 3; musyawarah → sila 4; keadilan → sila 5.</p>",
-  "video": []
- },
- {
-  "id": "TWK-03",
-  "kat": "TWK",
-  "modul": "UUD 1945",
-  "sub": "UUD 1945",
-  "judul": "UUD 1945: Kedudukan dan Sistematika",
-  "ringkas": "Pembukaan, batang tubuh, dan kedudukan UUD 1945.",
-  "html": "<p>UUD NRI 1945 adalah konstitusi tertulis tertinggi di Indonesia. Semua peraturan di bawahnya tidak boleh bertentangan.</p>\n<h2>Sistematika Setelah Amandemen</h2>\n<ul><li><b>Pembukaan</b> — 4 alinea; memuat tujuan negara.</li><li><b>Batang tubuh</b> — 16 bab, 37 pasal, 3 aturan peralihan, 2 aturan tambahan.</li></ul>\n<h2>Tujuan Negara (Alinea IV)</h2>\n<ul><li>Melindungi segenap bangsa dan seluruh tumpah darah Indonesia.</li><li>Memajukan kesejahteraan umum.</li><li>Mencerdaskan kehidupan bangsa.</li><li>Ikut melaksanakan ketertiban dunia.</li></ul>\n<p class=\"tip\">Pembukaan tidak dapat diubah — mengubahnya sama dengan membubarkan negara.</p>",
-  "video": [
-   {
-    "id": "1MqHM7YcjJE",
-    "judul": "TWK: Pilar NKRI",
-    "topik": "Pilar NKRI"
-   }
-  ]
- },
- {
-  "id": "TWK-04",
-  "kat": "TWK",
-  "modul": "UUD 1945",
-  "sub": "UUD 1945",
-  "judul": "Hafalan Penting Amandemen UUD 1945",
-  "ringkas": "Perubahan kunci tiap amandemen dan pasal-pasal penting.",
-  "html": "<p>Amandemen dilakukan 4 kali (1999–2002) oleh MPR.</p>\n<h2>Pokok Perubahan</h2>\n<table><thead><tr><th>Amandemen</th><th>Tahun</th><th>Pokok Perubahan</th></tr></thead><tbody><tr><td>I</td><td>1999</td><td>Pembatasan kekuasaan presiden (maksimal 2 periode).</td></tr><tr><td>II</td><td>2000</td><td>Hak asasi manusia, otonomi daerah, wilayah negara.</td></tr><tr><td>III</td><td>2001</td><td>Pemilihan presiden langsung, MK, DPD, pemilu, BPK.</td></tr><tr><td>IV</td><td>2002</td><td>DPR, pendidikan, perekonomian.</td></tr></tbody></table>\n<h2>Pasal yang Sering Diuji</h2>\n<ul><li>Pasal 1 ayat (2): kedaulatan di tangan rakyat.</li><li>Pasal 7: presiden menjabat 5 tahun, dapat dipilih kembali 1 kali.</li><li>Pasal 22E: pemilu setiap 5 tahun.</li><li>Pasal 24C: kewenangan Mahkamah Konstitusi.</li><li>Pasal 31: pendidikan; anggaran minimal 20% APBN/APBD.</li></ul>",
-  "video": []
- },
- {
   "id": "TWK-05",
   "kat": "TWK",
-  "modul": "UUD 1945",
-  "sub": "UUD 1945",
-  "judul": "Tabel Praktis Bab-Bab UUD 1945",
-  "ringkas": "Peta bab dan isinya untuk hafalan cepat.",
-  "html": "<p>Setelah amandemen, batang tubuh UUD 1945 terdiri dari 16 bab.</p>\n<h2>Peta Bab Penting</h2>\n<table><thead><tr><th>Bab</th><th>Isi</th></tr></thead><tbody><tr><td>I</td><td>Bentuk dan kedaulatan</td></tr><tr><td>II</td><td>MPR</td></tr><tr><td>III</td><td>Kekuasaan pemerintahan negara</td></tr><tr><td>V</td><td>Kementerian negara</td></tr><tr><td>VI</td><td>Pemerintahan daerah</td></tr><tr><td>VII</td><td>DPR</td></tr><tr><td>VIIA</td><td>DPD</td></tr><tr><td>VIIB</td><td>Pemilu</td></tr><tr><td>IX</td><td>Kekuasaan kehakiman</td></tr><tr><td>X</td><td>Warga negara dan penduduk</td></tr><tr><td>XII</td><td>Pertahanan dan keamanan</td></tr><tr><td>XIII</td><td>Pendidikan dan kebudayaan</td></tr></tbody></table>\n<p class=\"tip\">Urutan hafalan: I Bentuk, II MPR, III Presiden, VII DPR, VIIA DPD, VIIB Pemilu, IX Kekuasaan Kehakiman.</p>",
+  "modul": "Empat Konsensus Kebangsaan",
+  "sub": "Empat Konsensus Kebangsaan",
+  "judul": "UUD NRI 1945, Amandemen, dan Lembaga Negara",
+  "ringkas": "Pembukaan, batang tubuh, 4 kali amandemen, serta sistem ketatanegaraan Indonesia.",
+  "html": "<p>UUD NRI Tahun 1945 adalah hukum dasar tertulis tertinggi di Indonesia. Pembukaan UUD 1945 (4 alinea) memuat tujuan negara dan tidak dapat diubah.</p>\n<h2>Pokok Amandemen UUD 1945 (1999–2002)</h2>\n<table><thead><tr><th>Amandemen</th><th>Tahun</th><th>Perubahan Kunci</th></tr></thead><tbody>\n<tr><td>I</td><td>1999</td><td>Pembatasan masa jabatan Presiden maks. 2 periode (Pasal 7)</td></tr>\n<tr><td>II</td><td>2000</td><td>HAM (Pasal 28A–28J), otonomi daerah, DPR, wilayah negara</td></tr>\n<tr><td>III</td><td>2001</td><td>Pemilihan Presiden langsung, MK, DPD, KY, BPK, Pemilu (Pasal 22E)</td></tr>\n<tr><td>IV</td><td>2002</td><td>Pendidikan (min. 20% APBN/APBD), perekonomian, aturan peralihan</td></tr>\n</tbody></table>\n<h2>Lembaga Negara Utama</h2>\n<ul>\n<li><b>Eksekutif:</b> Presiden &amp; Wakil Presiden (sistem presidensial).</li>\n<li><b>Legislatif:</b> MPR, DPR (fungsi legislasi, anggaran, pengawasan), DPD (aspirasi daerah).</li>\n<li><b>Yudikatif:</b> MA (kasasi &amp; uji peraturan di bawah UU), MK (uji UU terhadap UUD, sengketa pemilu/kewenangan lembaga), KY (pengawasan hakim).</li>\n<li><b>Eksaminatif:</b> BPK (pemeriksaan pengelolaan keuangan negara).</li>\n</ul>",
   "video": []
  },
  {
   "id": "TWK-06",
   "kat": "TWK",
-  "modul": "Bhinneka Tunggal Ika",
-  "sub": "Bhinneka Tunggal Ika",
-  "judul": "Bhinneka Tunggal Ika dan Persatuan",
-  "ringkas": "Makna semboyan, keberagaman, dan pilar kebangsaan.",
-  "html": "<p>Bhinneka Tunggal Ika berarti \"berbeda-beda tetapi tetap satu\". Semboyan ini tertulis pada pita yang dicengkeram Garuda Pancasila.</p>\n<h2>Pilar Kebangsaan</h2>\n<ul><li>Pancasila</li><li>UUD NRI 1945</li><li>Negara Kesatuan Republik Indonesia (NKRI)</li><li>Bhinneka Tunggal Ika</li></ul>\n<h2>Contoh Sikap Persatuan</h2>\n<ul><li>Menghargai perbedaan suku, agama, dan budaya.</li><li>Menggunakan bahasa Indonesia sebagai pemersatu.</li><li>Menjaga kerukunan di lingkungan masyarakat.</li></ul>",
+  "modul": "Empat Konsensus Kebangsaan",
+  "sub": "Empat Konsensus Kebangsaan",
+  "judul": "NKRI dan Bhinneka Tunggal Ika",
+  "ringkas": "Bentuk negara kesatuan, otonomi daerah, dan semboyan persatuan dalam keberagaman.",
+  "html": "<p><b>NKRI</b> menegaskan bentuk negara kesatuan (Pasal 1 ayat (1) UUD 1945) yang tidak dapat diubah (Pasal 37 ayat (5)), sedangkan <b>Bhinneka Tunggal Ika</b> (Kitab Sutasoma karya Mpu Tantular) menegaskan persatuan dalam keberagaman suku, agama, ras, dan budaya.</p>\n<h2>Prinsip Kunci</h2>\n<ul>\n<li><b>Asas Desentralisasi &amp; Otonomi Daerah:</b> daerah mengatur urusan lokal kecuali 6 urusan absolut pemerintah pusat (politik luar negeri, pertahanan, keamanan, yustisi, moneter &amp; fiskal nasional, agama).</li>\n<li><b>Bhinneka Tunggal Ika:</b> tidak bersifat sektarian, mengakui pluralitas secara inklusif, dan mendorong gotong royong lintas latar belakang.</li>\n</ul>",
   "video": []
  },
  {
   "id": "TWK-07",
   "kat": "TWK",
-  "modul": "NKRI & Bela Negara",
-  "sub": "NKRI & Bela Negara",
-  "judul": "Negara dan Unsur-Unsurnya",
-  "ringkas": "Pengertian negara, unsur, dan fungsi negara.",
-  "html": "<p>Negara adalah organisasi yang memiliki wilayah, rakyat, dan pemerintahan yang berdaulat.</p>\n<h2>Unsur Negara</h2>\n<ul><li><b>Konstitutif:</b> wilayah, rakyat, pemerintah yang berdaulat.</li><li><b>Deklaratif:</b> pengakuan dari negara lain (de facto dan de jure).</li></ul>\n<h2>Fungsi Negara</h2>\n<ul><li>Melaksanakan ketertiban (stabilitas).</li><li>Mengusahakan kesejahteraan rakyat.</li><li>Pertahanan dan keamanan.</li><li>Menegakkan keadilan.</li></ul>",
-  "video": []
- },
- {
-  "id": "TWK-08",
-  "kat": "TWK",
-  "modul": "NKRI & Bela Negara",
-  "sub": "NKRI & Bela Negara",
-  "judul": "Bela Negara dan Nilai Dasarnya",
-  "ringkas": "Konsep bela negara, dasar hukum, dan contohnya.",
-  "html": "<p>Bela negara adalah sikap dan perilaku warga negara yang dijiwai kecintaan terhadap NKRI berdasarkan Pancasila dan UUD 1945.</p>\n<h2>Dasar Hukum</h2>\n<ul><li>Pasal 27 ayat (3) UUD 1945: setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.</li><li>Pasal 30 ayat (1): tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara.</li><li>UU No. 3 Tahun 2002 tentang Pertahanan Negara.</li></ul>\n<h2>Nilai Dasar Bela Negara</h2>\n<ul><li>Cinta tanah air</li><li>Sadar berbangsa dan bernegara</li><li>Setia pada Pancasila</li><li>Rela berkorban untuk bangsa dan negara</li><li>Kemampuan awal bela negara</li></ul>",
-  "video": []
- },
- {
-  "id": "TWK-09",
-  "kat": "TWK",
-  "modul": "NKRI & Bela Negara",
-  "sub": "NKRI & Bela Negara",
-  "judul": "Ancaman terhadap Kedaulatan",
-  "ringkas": "Ancaman militer dan nonmiliter beserta contohnya.",
-  "html": "<h2>Jenis Ancaman</h2>\n<table><thead><tr><th>Jenis</th><th>Contoh</th></tr></thead><tbody><tr><td>Militer</td><td>Agresi, invasi, spionase, sabotase, teror bersenjata.</td></tr><tr><td>Nonmiliter</td><td>Narkoba, radikalisme, berita bohong (hoaks), perang ekonomi, serangan siber.</td></tr></tbody></table>\n<p>Ancaman nonmiliter lebih sering muncul di soal karena relevan dengan kehidupan sehari-hari.</p>",
-  "video": []
- },
- {
-  "id": "TWK-10",
-  "kat": "TWK",
-  "modul": "Tata Negara",
-  "sub": "Tata Negara",
-  "judul": "Lembaga-Lembaga Negara",
-  "ringkas": "Fungsi MPR, DPR, DPD, Presiden, MK, MA, KY, BPK.",
-  "html": "<h2>Lembaga Negara dan Fungsi Utama</h2>\n<table><thead><tr><th>Lembaga</th><th>Fungsi Utama</th></tr></thead><tbody><tr><td>MPR</td><td>Mengubah/menetapkan UUD; melantik presiden dan wapres.</td></tr><tr><td>DPR</td><td>Membentuk UU, fungsi anggaran, fungsi pengawasan.</td></tr><tr><td>DPD</td><td>Mengajukan RUU terkait otonomi daerah; ikut membahas.</td></tr><tr><td>Presiden</td><td>Kepala negara sekaligus kepala pemerintahan.</td></tr><tr><td>MK</td><td>Menguji UU terhadap UUD; memutus sengketa lembaga negara; sengketa pemilu.</td></tr><tr><td>MA</td><td>Kekuasaan kehakiman tertinggi; mengadili kasasi.</td></tr><tr><td>KY</td><td>Mengusulkan pengangkatan hakim agung; menjaga kode etik hakim.</td></tr><tr><td>BPK</td><td>Memeriksa pengelolaan keuangan negara.</td></tr></tbody></table>\n<p class=\"tip\">Beda MK vs MA: MK menguji <b>UU terhadap UUD</b>; MA mengadili <b>perkara</b>.</p>",
-  "video": []
- },
- {
-  "id": "TWK-11",
-  "kat": "TWK",
-  "modul": "Tata Negara",
-  "sub": "Tata Negara",
-  "judul": "Sistem Pemerintahan Indonesia",
-  "ringkas": "Presidensial, pembagian kekuasaan, dan otonomi daerah.",
-  "html": "<h2>Ciri Sistem Presidensial</h2>\n<ul><li>Presiden sebagai kepala negara dan kepala pemerintahan.</li><li>Presiden dipilih langsung oleh rakyat.</li><li>Presiden tidak bertanggung jawab kepada DPR.</li></ul>\n<h2>Pembagian Kekuasaan</h2>\n<ul><li><b>Eksekutif:</b> menjalankan UU (presiden dan jajarannya).</li><li><b>Legislatif:</b> membuat UU (MPR, DPR, DPD).</li><li><b>Yudikatif:</b> mengadili (MA, MK, KY).</li></ul>",
-  "video": []
- },
- {
-  "id": "TWK-12",
-  "kat": "TWK",
-  "modul": "Sejarah Nasional",
-  "sub": "Sejarah Nasional",
-  "judul": "Sejarah Kebangkitan Nasional",
-  "ringkas": "Budi Utomo, Sumpah Pemuda, dan Proklamasi.",
-  "html": "<h2>Momen Penting</h2>\n<table><thead><tr><th>Tanggal</th><th>Peristiwa</th><th>Makna</th></tr></thead><tbody><tr><td>20 Mei 1908</td><td>Budi Utomo didirikan</td><td>Awal kebangkitan nasional.</td></tr><tr><td>28 Okt 1928</td><td>Sumpah Pemuda</td><td>Satu nusa, satu bangsa, satu bahasa.</td></tr><tr><td>17 Agu 1945</td><td>Proklamasi</td><td>Titik awal Indonesia merdeka.</td></tr></tbody></table>\n<h2>Tokoh Proklamasi</h2>\n<ul><li>Soekarno — pembaca teks proklamasi.</li><li>Mohammad Hatta — mendampingi, menandatangani.</li><li>Ahmad Soebardjo — menyusun teks.</li><li>Sayuti Melik — mengetik teks proklamasi.</li></ul>",
-  "video": []
- },
- {
-  "id": "TWK-13",
-  "kat": "TWK",
-  "modul": "Sejarah Nasional",
-  "sub": "Sejarah Nasional",
-  "judul": "Sidang BPUPKI dan PPKI",
-  "ringkas": "Lembaga perumus dasar negara dan hasilnya.",
-  "html": "<h2>BPUPKI</h2>\n<ul><li>Dibentuk 1 Maret 1945; ketua Dr. Radjiman Wedyodiningrat.</li><li>Sidang I (29 Mei–1 Juni 1945): rumusan dasar negara.</li><li>1 Juni 1945: pidato Soekarno tentang Pancasila.</li><li>Sidang II (10–17 Juli 1945): rancangan UUD.</li></ul>\n<h2>PPKI</h2>\n<ul><li>Dibentuk 7 Agustus 1945; ketua Soekarno.</li><li>18 Agustus 1945: mengesahkan UUD 1945, memilih Soekarno-Hatta.</li><li>19 Agustus 1945: membentuk kementerian dan membagi wilayah.</li></ul>",
-  "video": []
- },
- {
-  "id": "TWK-14",
-  "kat": "TWK",
   "modul": "Bahasa Indonesia",
   "sub": "Bahasa Indonesia",
-  "judul": "Ejaan dan Tanda Baca",
-  "ringkas": "PUEBI: titik dua, koma, huruf kapital, dan lainnya.",
-  "html": "<h2>Penggunaan Utama</h2>\n<table><thead><tr><th>Tanda/Kaidah</th><th>Digunakan</th></tr></thead><tbody><tr><td>Titik dua (:)</td><td>Sebelum rincian setelah pernyataan lengkap.</td></tr><tr><td>Koma (,)</td><td>Memisahkan unsur dalam perincian.</td></tr><tr><td>Huruf kapital</td><td>Awal kalimat, nama diri, nama jabatan diikuti nama.</td></tr><tr><td>Tanda hubung (-)</td><td>Menyambung kata dasar yang terpisah pergantian baris.</td></tr><tr><td>Huruf miring</td><td>Judul buku, istilah asing.</td></tr></tbody></table>\n<p class=\"tip\">Contoh benar: <em>Peserta membawa: KTP, kartu ujian, dan pensil.</em></p>",
+  "judul": "Ejaan (EYD V), Kata Baku, dan Kalimat Efektif",
+  "ringkas": "Kaidah kebahasaan untuk memahami, menggunakan, mengevaluasi, dan merefleksi teks secara tepat.",
+  "html": "<p>Materi <b>Bahasa Indonesia</b> dalam KepmenPAN-RB No. 674/2026 menilai penguasaan kebahasaan dan kemampuan berbahasa Indonesia yang baik dan benar sebagai bahasa nasional dan bahasa negara.</p>\n<h2>Fokus Uji yang Paling Sering Muncul</h2>\n<ul>\n<li><b>Kata Baku (KBBI):</b> <i>apotek</i> (bukan apotik), <i>praktik</i> (bukan praktek), <i>risiko</i> (bukan resiko), <i>analisis</i> (bukan analisa), <i>sistem</i> (bukan sistim), <i>nasihat</i> (bukan nasehat), <i>aktivitas</i> (bukan aktifitas).</li>\n<li><b>Imbuhan vs Kata Depan:</b> <i>di-</i> digabung jika kata kerja pasif (<i>ditulis, dibaca</i>), dipisah jika menunjukkan tempat (<i>di kantor, di atas</i>).</li>\n<li><b>Kalimat Efektif:</b> jelas subjek dan predikat, hemat kata (tidak pleonasme seperti <i>para hadirin sekalian</i>), paralel, dan logis.</li>\n<li><b>Penalaran Bacaan:</b> menentukan ide pokok/gagasan utama, simpulan teks, kalimat tidak padu, dan evaluasi makna tersirat.</li>\n</ul>",
   "video": [
    {
     "id": "2CZGR4do8AY",
-    "judul": "Soal TWK: Bahasa Indonesia",
+    "judul": "Soal TWK Bahasa Indonesia yang Sering Keluar",
     "topik": "Bahasa Indonesia"
    },
    {
     "id": "IeDzMaW6CXU",
-    "judul": "Part 11: TWK Bahasa Indonesia",
+    "judul": "Pembahasan TWK Bahasa Indonesia",
     "topik": "Bahasa Indonesia"
    }
   ]
  },
  {
-  "id": "TWK-15",
-  "kat": "TWK",
-  "modul": "Bahasa Indonesia",
-  "sub": "Bahasa Indonesia",
-  "judul": "Kata Baku dan Kalimat Efektif",
-  "ringkas": "Ciri kata baku dan kalimat efektif untuk soal TWK.",
-  "html": "<h2>Ciri Kata Baku</h2>\n<ul><li>Sesuai KBBI, tidak dipengaruhi dialek atau bahasa asing.</li><li>Contoh benar: <em>karena, dengan, teknis, izin, rapor</em>.</li></ul>\n<h2>Ciri Kalimat Efektif</h2>\n<ul><li>Satu gagasan utama.</li><li>Tidak boros kata (contoh boros: <em>para hadirin</em>; benar: <em>hadirin</em>).</li><li>Struktur subjek–predikat jelas.</li></ul>",
-  "video": []
- },
- {
-  "id": "TWK-16",
-  "kat": "TWK",
-  "modul": "TWK Umum",
-  "sub": "Umum",
-  "judul": "Nasionalisme dan Wawasan Kebangsaan",
-  "ringkas": "Konsep nasionalisme, wawasan nusantara, dan ketahanan nasional.",
-  "html": "<h2>Nasionalisme</h2>\n<p>Sikap mencintai bangsa dan negara di atas kepentingan pribadi/golongan.</p>\n<h2>Wawasan Nusantara</h2>\n<p>Cara pandang bangsa Indonesia tentang diri dan lingkungannya yang mengutamakan persatuan dan kesatuan dalam wadah NKRI.</p>\n<h2>Ketahanan Nasional</h2>\n<p>Kondisi dinamis bangsa yang meliputi ketangguhan menghadapi ancaman, gangguan, hambatan, dan tantangan (AGHT).</p>",
-  "video": []
- },
- {
-  "id": "TWK-17",
-  "kat": "TWK",
-  "modul": "TWK Umum",
-  "sub": "Umum",
-  "judul": "Integritas dan Anti Korupsi",
-  "ringkas": "Nilai integritas ASN dan bentuk korupsi.",
-  "html": "<h2>Nilai Dasar ASN (BerAKHLAK)</h2>\n<ul><li>Berorientasi Pelayanan</li><li>Akuntabel</li><li>Kompeten</li><li>Harmonis</li><li>Loyal</li><li>Adaptif</li><li>Kolaboratif</li></ul>\n<h2>Bentuk Korupsi</h2>\n<ul><li>Suap, gratifikasi, pungutan liar.</li><li>Kolusi dan nepotisme.</li><li>Penyalahgunaan wewenang.</li></ul>",
-  "video": []
- },
- {
-  "id": "TIU-18",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Aritmatika Dasar dan Hitung Cepat",
-  "ringkas": "Operasi bilangan, persen, dan trik hitung cepat.",
-  "html": "<h2>Prioritas Operasi</h2>\n<p>Urutan: kurung → pangkat/akar → kali/bagi → tambah/kurang.</p>\n<h2>Persen</h2>\n<ul><li>a% dari b = (a/100) × b.</li><li>Naik p%: kalikan (1 + p/100).</li><li>Turun p%: kalikan (1 − p/100).</li></ul>\n<h2>Diskon Ganda</h2>\n<p>Diskon 20% + 10% ≠ 30%. Hitung bertahap: harga × 0,8 × 0,9.</p>\n<p class=\"tip\">Trik: 25% = ¼; 12,5% = ⅛; 33⅓% = ⅓.</p>\n<h2>Hitung cepat</h2><p>Gunakan urutan operasi: kurung, pangkat/akar, kali/bagi dari kiri ke kanan, kemudian tambah/kurang. Contoh: 48 ÷ 6 × 2 = 16, bukan 4.</p><h2>Uraikan angka</h2><p>19 × 35 = (20 × 35) − 35 = 665. Pecah angka untuk membuat hitungan lebih ringan, lalu periksa kewajaran hasil dengan pembulatan.</p><h2>Persen bertahap</h2><p>Nilai 100 yang naik 20% lalu turun 20% menjadi 100 × 1,2 × 0,8 = 96. Persentase kedua selalu memakai nilai terbaru.</p><p class='tip'>Ubah persen menjadi pengali: naik p% berarti ×(1+p/100), turun p% berarti ×(1−p/100).</p>",
-  "video": [
-   {
-    "id": "a_GKIp0E50g",
-    "judul": "Cerdas CPNS: Trik Hitung Cepat TIU",
-    "topik": "Hitung cepat"
-   }
-  ]
- },
- {
-  "id": "TIU-19",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Perbandingan dan Skala",
-  "ringkas": "Perbandingan senilai, berbalik nilai, dan skala.",
-  "html": "<h2>Perbandingan Senilai</h2>\n<p>Jika satu besaran naik, yang lain naik. Rumus: a1/a2 = b1/b2.</p>\n<h2>Perbandingan Berbalik Nilai</h2>\n<p>Jika satu naik, yang lain turun. Rumus: a1 × b1 = a2 × b2.</p>\n<h2>Skala</h2>\n<p>Skala = jarak peta : jarak sebenarnya (satuan disamakan).</p>\n<p class=\"tip\">Soal pekerja: \"n pekerja selesai dalam x hari\" → gunakan perbandingan berbalik nilai.</p>\n<h2>Kenali jenis perbandingan</h2><p>Senilai: kedua besaran berubah searah dan perbandingannya tetap. Berbalik nilai: hasil kali kedua besaran tetap, jika kondisi lain tidak berubah.</p><h2>Contoh pekerja</h2><p>8 pekerja menyelesaikan pekerjaan dalam 15 hari. Dengan produktivitas sama, 12 pekerja perlu 8 × 15 ÷ 12 = 10 hari.</p><h2>Contoh skala</h2><p>Skala 1:100.000 berarti 1 cm pada peta mewakili 1 km. Jarak peta 3,5 cm mewakili 3,5 km.</p><p class='tip'>Samakan satuan dan pastikan jumlah pekerjaan atau produktivitas tidak berubah sebelum memakai perbandingan.</p>",
-  "video": [
-   {
-    "id": "Jhlb4lN6YKM",
-    "judul": "Soal Cerita Perbandingan",
-    "topik": "Perbandingan"
-   },
-   {
-    "id": "GqBac28v86k",
-    "judul": "Soal HOTS Perbandingan Kuantitatif",
-    "topik": "Perbandingan"
-   }
-  ]
- },
- {
-  "id": "TIU-20",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Aritmatika Sosial",
-  "ringkas": "Untung, rugi, diskon, bunga, dan bruto/netto/tara.",
-  "html": "<h2>Untung & Rugi</h2>\n<ul><li>Untung = jual − beli.</li><li>Rugi = beli − jual.</li><li>% untung = untung/beli × 100%.</li></ul>\n<h2>Bunga Tunggal</h2>\n<p>Bunga = modal × suku bunga × waktu.</p>\n<h2>Bruto, Netto, Tara</h2>\n<ul><li>Bruto = berat kotor.</li><li>Netto = berat bersih.</li><li>Tara = bruto − netto.</li></ul>\n<h2>Untung dan rugi</h2><p>Untung = harga jual − harga beli; persentase untung umumnya dibandingkan dengan harga beli. Barang Rp80.000 yang dijual Rp92.000 memberi untung Rp12.000 atau 15%.</p><h2>Diskon bertingkat</h2><p>Diskon 20% lalu 10% pada Rp200.000: 200.000 × 0,8 × 0,9 = Rp144.000; diskon efektifnya 28%, bukan 30%.</p><h2>Bunga tunggal</h2><p>Bunga = modal × suku bunga per periode × jumlah periode. Bunga 12% per tahun selama 6 bulan memakai 0,5 tahun.</p><p class='tip'>Cermati dasar perhitungan persentase pada tiap langkah.</p>",
-  "video": []
- },
- {
-  "id": "TIU-21",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Peluang dan Kombinatorika",
-  "ringkas": "Peluang kejadian dan aturan perkalian.",
-  "html": "<h2>Peluang</h2>\n<p>P(A) = banyak kejadian A / banyak seluruh kejadian.</p>\n<h2>Aturan Perkalian</h2>\n<p>Jika ada m cara dan n cara untuk dua langkah berurutan, total = m × n.</p>\n<h2>Permutasi vs Kombinasi</h2>\n<ul><li>Permutasi: urutan penting. nPr = n!/(n−r)!.</li><li>Kombinasi: urutan tidak penting. nCr = n!/(r!(n−r)!).</li></ul>",
-  "video": []
- },
- {
-  "id": "TIU-22",
-  "kat": "TIU",
-  "modul": "Deret Angka",
-  "sub": "Deret Angka",
-  "judul": "Pola Bilangan dan Deret",
-  "ringkas": "Deret aritmatika, geometri, dan pola campuran.",
-  "html": "<h2>Deret Aritmatika</h2>\n<p>Selisih tetap. Un = a + (n−1)b; Sn = n/2 (a + Un).</p>\n<h2>Deret Geometri</h2>\n<p>Rasio tetap. Un = a × r^(n−1).</p>\n<h2>Pola Lain</h2>\n<ul><li>Pola kuadrat: 1, 4, 9, 16, 25, …</li><li>Pola Fibonacci: 1, 1, 2, 3, 5, 8, …</li><li>Pola berselang: lompati suku ganjil-genap.</li></ul>\n<p class=\"tip\">Jika deret tampak acak, cek selisih antar suku — sering ada pola selisih bertingkat.</p>\n<h2>Urutan menemukan pola</h2><ol><li>Hitung selisih antar suku.</li><li>Jika belum teratur, periksa selisih tingkat kedua.</li><li>Uji rasio, kuadrat/kubik, atau operasi berulang.</li><li>Pisahkan suku ganjil dan genap untuk pola berselang.</li></ol><h2>Contoh</h2><p>2, 5, 10, 17 memiliki selisih 3, 5, 7; selisih bertambah 2, jadi suku selanjutnya 26. Deret 2, 10, 4, 20, 6, 30 memuat dua pola: 2,4,6 dan 10,20,30; suku berikutnya 8.</p><p class='tip'>Pilih aturan sederhana yang menjelaskan semua suku, bukan hanya dua suku pertama.</p>",
-  "video": [
-   {
-    "id": "BMGKlTW8veY",
-    "judul": "Trik Cepat Pola Bilangan Tabel",
-    "topik": "Pola bilangan"
-   },
-   {
-    "id": "_Ez3NT7mh24",
-    "judul": "Soal TIU Pola Bilangan Part 7",
-    "topik": "Pola bilangan"
-   }
-  ]
- },
- {
-  "id": "TIU-23",
-  "kat": "TIU",
-  "modul": "Deret Angka",
-  "sub": "Deret Angka",
-  "judul": "Deret Huruf dan Simbol",
-  "ringkas": "Pola deret huruf berdasarkan urutan abjad.",
-  "html": "<h2>Dasar</h2>\n<p>Konversi huruf ke angka: A=1, B=2, …, Z=26.</p>\n<h2>Pola Umum</h2>\n<ul><li>+2: A, C, E, G, …</li><li>−1: F, E, D, C, …</li><li>Berselang: A, Z, B, Y, C, X, …</li></ul>\n<p class=\"tip\">Tulis angka di bawah huruf untuk menemukan pola selisihnya.</p>",
-  "video": []
- },
- {
-  "id": "TIU-24",
+  "id": "TIU-08",
   "kat": "TIU",
   "modul": "Verbal",
-  "sub": "Analogi",
-  "judul": "Analogi Kata",
-  "ringkas": "Hubungan kata: sinonim, antonim, sebab-akibat, bagian-keseluruhan.",
-  "html": "<h2>Jenis Hubungan</h2>\n<table><thead><tr><th>Jenis</th><th>Contoh</th></tr></thead><tbody><tr><td>Sinonim</td><td>Pandai : Cerdas</td></tr><tr><td>Antonim</td><td>Rajin : Malas</td></tr><tr><td>Sebab-akibat</td><td>Hujan : Basah</td></tr><tr><td>Bagian-keseluruhan</td><td>Roda : Mobil</td></tr><tr><td>Alat-fungsi</td><td>Pisau : Memotong</td></tr></tbody></table>\n<p class=\"tip\">Tentukan hubungan pasangan soal lebih dulu, lalu cari pilihan yang hubungannya sama.</p>",
-  "video": [
-   {
-    "id": "bCDoV2dB3kc",
-    "judul": "Soal TIU Analogi Kata dan Kalimat",
-    "topik": "Analogi"
-   },
-   {
-    "id": "Eau9uJJOH-c",
-    "judul": "Soal TIU Analogi 2025",
-    "topik": "Analogi"
-   }
-  ]
- },
- {
-  "id": "TIU-25",
-  "kat": "TIU",
-  "modul": "Verbal",
-  "sub": "Analogi",
-  "judul": "Sinonim, Antonim, dan Padanan",
-  "ringkas": "Strategi menjawab soal makna kata.",
-  "html": "<h2>Sinonim</h2>\n<p>Pilih kata yang maknanya paling dekat, bukan hanya mirip bunyi.</p>\n<h2>Antonim</h2>\n<p>Pilih lawan makna yang setara (jangan hanya \"tidak …\").</p>\n<h2>Tips</h2>\n<ul><li>Baca semua pilihan sebelum memilih.</li><li>Uji kata dalam kalimat untuk memastikan makna.</li></ul>",
-  "video": []
- },
- {
-  "id": "TIU-26",
-  "kat": "TIU",
-  "modul": "Logika",
-  "sub": "Analitis",
-  "judul": "Silogisme dan Penarikan Kesimpulan",
-  "ringkas": "Premis, kesimpulan valid, dan jebakan umum.",
-  "html": "<h2>Bentuk Silogisme</h2>\n<p>Premis 1: Semua A adalah B.<br>Premis 2: Semua B adalah C.<br>Kesimpulan: Semua A adalah C.</p>\n<h2>Kesimpulan Valid</h2>\n<ul><li>Semua A → B, Sebagian A → B, atau negasi.</li><li>Jangan menyimpulkan di luar premis.</li></ul>\n<p class=\"tip\">Gunakan diagram lingkaran (himpunan) untuk soal silogisme kompleks.</p>",
+  "sub": "Silogisme",
+  "judul": "Silogisme dan Penarikan Kesimpulan Deduktif",
+  "ringkas": "Menghubungkan premis-premis secara logis tanpa menambahkan asumsi di luar informasi.",
+  "html": "<p><b>Silogisme</b> mengukur kemampuan bernalar deduktif dari premis-premis yang diberikan untuk menarik <b>satu kesimpulan logis yang pasti benar</b> tanpa asumsi tambahan.</p>\n<h2>Aturan Emas Silogisme</h2>\n<ul>\n<li><b>Modus Ponens:</b> Jika P → Q, dan P benar, maka Q benar.</li>\n<li><b>Modus Tollens:</b> Jika P → Q, dan ~Q benar, maka ~P benar.</li>\n<li><b>Silogisme Hipotetis:</b> Jika P → Q dan Q → R, maka P → R (setara kontraposisinya: ~R → ~P).</li>\n<li><b>Kuantor:</b> Premis <i>Semua</i> + <i>Sebagian</i> selalu menghasilkan kesimpulan <i>Sebagian/Beberapa</i>.</li>\n<li><b>Negasi:</b> Ingkaran dari <i>Semua A adalah B</i> adalah <i>Ada/Sebagian A bukan B</i> (bukan <i>Semua A bukan B</i>).</li>\n</ul>\n<p class=\"tip\">Hati-hati jebakan: Jika P → Q, maka ~P tidak otomatis menghasilkan ~Q, dan Q tidak otomatis menghasilkan P!</p>",
   "video": [
    {
     "id": "pGQP7T4QMa4",
-    "judul": "Memperkuat vs Memperlemah Argumen",
-    "topik": "Silogisme & argumen"
+    "judul": "Soal TIU Silogisme & Argumen Menjebak",
+    "topik": "Silogisme"
    }
   ]
  },
  {
-  "id": "TIU-27",
+  "id": "TIU-09",
   "kat": "TIU",
-  "modul": "Logika",
+  "modul": "Verbal",
+  "sub": "Penalaran Induktif",
+  "judul": "Penalaran Induktif (Pembaruan Resmi CPNS 2026)",
+  "ringkas": "Mengidentifikasi pola, tren, dan prinsip umum dari rangkaian informasi untuk menarik generalisasi terbaik.",
+  "html": "<p><b>Pembaruan KepmenPAN-RB No. 674 Tahun 2026:</b> Pada kemampuan verbal TIU, <b>Analogi Kata resmi ditiadakan</b> dan digantikan oleh <b>Penalaran Induktif</b>.</p>\n<h2>Apa yang Diukur?</h2>\n<p>Kemampuan mengidentifikasi pola hubungan, tren, atau prinsip umum dari serangkaian informasi terpisah untuk merumuskan <b>generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar</b>.</p>\n<h2>Strategi Menjawab Penalaran Induktif</h2>\n<ol>\n<li><b>Identifikasi pola data:</b> apakah tren bergerak searah (berbanding lurus), berlawanan arah, atau bergantung variabel pembeda tertentu?</li>\n<li><b>Hindari overgeneralisasi:</b> curigai opsi dengan kata absolut seperti <i>selalu, pasti, semua, mustahil, tidak pernah, satu-satunya</i> jika data hanya mencakup beberapa sampel.</li>\n<li><b>Pilih simpulan paling proporsional:</b> opsi terbaik memakai bahasa probabilistik yang akurat (<i>berkorelasi, cenderung, berpotensi, berkontribusi</i>) dan setia pada lingkup data.</li>\n</ol>\n<p class=\"tip\">Berbeda dari silogisme (deduktif: pasti 100% dari premis), penalaran induktif mencari kesimpulan atau prediksi yang <b>paling kuat didukung bukti</b>.</p>",
+  "video": []
+ },
+ {
+  "id": "TIU-10",
+  "kat": "TIU",
+  "modul": "Verbal",
   "sub": "Analitis",
-  "judul": "Analitis dan Penalaran",
-  "ringkas": "Urutan, posisi, dan jadwal.",
-  "html": "<h2>Langkah</h2>\n<ul><li>Tulis semua entitas dan aturan batasannya.</li><li>Buat tabel/kotak posisi jika perlu.</li><li>Eliminasi pilihan yang melanggar aturan.</li></ul>\n<h2>Contoh</h2>\n<p>\"A lebih tua dari B; C paling muda\" → susun urutan dari tua ke muda.</p>",
+  "judul": "Penalaran Analitis: Urutan, Jadwal, dan Batasan",
+  "ringkas": "Mengurai informasi kompleks, memetakan relasi antarvariabel, dan menyusun keputusan valid.",
+  "html": "<p><b>Penalaran Analitis</b> mengukur kemampuan mengurai syarat kompleks (urutan antrean, posisi duduk melingkar, penjadwalan, peringkat, pembagian tim) untuk menemukan konfigurasi yang memenuhi seluruh batasan.</p>\n<h2>Teknik Cepat 3 Langkah</h2>\n<ol>\n<li><b>Tulis slot kosong terlebih dahulu:</b> mis. <code>1 _ 2 _ 3 _ 4 _ 5 _</code> atau lingkaran 6 kursi.</li>\n<li><b>Isi syarat pasti (anchor) duluan:</b> mis. <i>Citra di urutan 1</i>, <i>Hukum hari Rabu</i>.</li>\n<li><b>Kunci blok berdekatan &amp; eliminasi:</b> gabungkan pasangan yang wajib bersebelahan (mis. <code>[A, B]</code>), lalu buang opsi yang melanggar syarat larangan.</li>\n</ol>",
   "video": []
  },
  {
-  "id": "TIU-28",
+  "id": "TIU-11",
+  "kat": "TIU",
+  "modul": "Numerik",
+  "sub": "Berhitung",
+  "judul": "Berhitung Cepat: Pecahan, Desimal, dan Persen",
+  "ringkas": "Operasi hitung sederhana dengan trik pecahan istimewa dan penyederhanaan aljabar.",
+  "html": "<p><b>Berhitung</b> menguji kecepatan dan ketelitian operasi aritmetika dasar tanpa kalkulator.</p>\n<h2>Hafalan Pecahan Istimewa Wajib</h2>\n<table><thead><tr><th>Pecahan</th><th>Desimal</th><th>Persen</th></tr></thead><tbody>\n<tr><td>1/8</td><td>0,125</td><td>12,5%</td></tr>\n<tr><td>1/6</td><td>0,1667</td><td>16,67%</td></tr>\n<tr><td>1/4</td><td>0,25</td><td>25%</td></tr>\n<tr><td>1/3</td><td>0,3333</td><td>33,33%</td></tr>\n<tr><td>3/8</td><td>0,375</td><td>37,5%</td></tr>\n<tr><td>5/8</td><td>0,625</td><td>62,5%</td></tr>\n<tr><td>7/8</td><td>0,875</td><td>87,5%</td></tr>\n</tbody></table>\n<h2>Identitas Aljabar Penghemat Waktu</h2>\n<ul>\n<li><code>a² - b² = (a - b)(a + b)</code></li>\n<li><code>(a + b)² = a² + 2ab + b²</code></li>\n<li>Cek <b>digit satuan</b> dan <b>taksiran cepat</b> untuk mengeliminasi 3–4 opsi dalam hitungan detik.</li>\n</ul>",
+  "video": [
+   {
+    "id": "a_GKIp0E50g",
+    "judul": "Trik Hitung Cepat Soal TIU CPNS 2026",
+    "topik": "Berhitung"
+   },
+   {
+    "id": "f1-b-cilcRs",
+    "judul": "Dasar-Dasar TIU yang Paling Banyak Digunakan",
+    "topik": "Dasar TIU"
+   }
+  ]
+ },
+ {
+  "id": "TIU-12",
+  "kat": "TIU",
+  "modul": "Numerik",
+  "sub": "Deret Angka",
+  "judul": "Pola Bilangan dan Deret Angka",
+  "ringkas": "Mengenali pola aritmetika, geometri, bertingkat, Fibonacci, dan deret larik (lompat).",
+  "html": "<p><b>Deret Angka</b> mengukur ketajaman mengenali pola hubungan antarbilangan.</p>\n<h2>5 Pola Paling Sering Keluar</h2>\n<ol>\n<li><b>Aritmetika / Bertingkat:</b> selisih tetap (+4, +4) atau selisih bertambah teratur (+2, +4, +6, +8).</li>\n<li><b>Geometri:</b> rasio perkalian/pembagian tetap (×2, ×3, ÷2).</li>\n<li><b>Kombinasi operasi:</b> mis. ×2 lalu +1 secara berulang.</li>\n<li><b>Deret Larik (Lompat 1 atau 2):</b> angka naik-turun acak biasanya terdiri dari 2–3 sub-deret yang disisipkan bergantian.</li>\n<li><b>Fibonacci:</b> suku berikutnya = jumlah dua suku sebelumnya (1, 1, 2, 3, 5, 8, 13...).</li>\n</ol>",
+  "video": [
+   {
+    "id": "_Ez3NT7mh24",
+    "judul": "Soal TIU CPNS 2026: Pola Bilangan",
+    "topik": "Deret Angka"
+   },
+   {
+    "id": "BMGKlTW8veY",
+    "judul": "Trik Cepat Pola Bilangan",
+    "topik": "Deret Angka"
+   }
+  ]
+ },
+ {
+  "id": "TIU-13",
+  "kat": "TIU",
+  "modul": "Numerik",
+  "sub": "Perbandingan Kuantitatif",
+  "judul": "Perbandingan Kuantitatif 2 dan 3 Data (Update 2026)",
+  "ringkas": "Menarik kesimpulan hubungan antara dua atau tiga besaran kuantitatif secara cepat dan tepat.",
+  "html": "<p><b>Pembaruan KepmenPAN-RB No. 674 Tahun 2026:</b> Perbandingan kuantitatif kini secara eksplisit mencakup penarikan kesimpulan berdasarkan <b>dua atau tiga data kuantitatif</b> (mis. membandingkan <code>P</code>, <code>Q</code>, dan <code>R</code>).</p>\n<h2>Strategi Cepat</h2>\n<ul>\n<li><b>Samakan satuan/bentuk:</b> ubah semua ke desimal, persen, atau pecahan berpenyebut sama sebelum mengurutkan.</li>\n<li><b>Bandingkan selisih <code>P - Q</code>:</b> pada soal bervariabel dalam interval (mis. <code>2 &lt; x &lt; 5</code>), cek tanda <code>P - Q</code> di ujung-ujung interval.</li>\n<li><b>Uji 2 nilai berbeda untuk variabel bebas:</b> jika 1 nilai memberi <code>P &gt; Q</code> dan nilai lain memberi <code>P &lt; Q</code>, maka jawabannya <i>hubungan tidak dapat ditentukan</i>.</li>\n</ul>",
+  "video": [
+   {
+    "id": "GqBac28v86k",
+    "judul": "Soal TIU HOTS: Perbandingan Kuantitatif",
+    "topik": "Perbandingan Kuantitatif"
+   },
+   {
+    "id": "Jhlb4lN6YKM",
+    "judul": "Soal TIU Perbandingan",
+    "topik": "Perbandingan"
+   }
+  ]
+ },
+ {
+  "id": "TIU-14",
+  "kat": "TIU",
+  "modul": "Numerik",
+  "sub": "Soal Cerita",
+  "judul": "Soal Cerita Kuantitatif: Jarak, Kerja, Aritmetika Sosial, Peluang",
+  "ringkas": "Menerjemahkan informasi teks menjadi model matematika sederhana.",
+  "html": "<p><b>Soal Cerita</b> menguji analisis kuantitatif dari permasalahan sehari-hari.</p>\n<h2>Rumus Inti Wajib Kuasai</h2>\n<ul>\n<li><b>Kecepatan, Jarak, Waktu:</b> <code>s = v × t</code>; waktu berpapasan <code>t = s / (v₁ + v₂)</code>; waktu menyusul <code>t = Δs / (v₂ - v₁)</code>.</li>\n<li><b>Perbandingan Senilai vs Berbalik Nilai:</b> jumlah barang &amp; harga → senilai; jumlah pekerja &amp; hari selesai → berbalik nilai (<code>P₁ × H₁ = P₂ × H₂</code>).</li>\n<li><b>Kerja Bersama:</b> <code>1/T = 1/A + 1/B</code>.</li>\n<li><b>Aritmetika Sosial:</b> Harga setelah diskon <code>d%</code> = <code>(100% - d%) × Harga Awal</code>; Persen untung = <code>(Untung / Harga Beli) × 100%</code>.</li>\n<li><b>Rata-rata Gabungan:</b> <code>x̄_gab = (n₁·x̄₁ + n₂·x̄₂) / (n₁ + n₂)</code>.</li>\n</ul>",
+  "video": [
+   {
+    "id": "T41n4ynxwzs",
+    "judul": "Trik Cepat Ngerjain Soal TIU SKD CPNS",
+    "topik": "Soal Cerita"
+   }
+  ]
+ },
+ {
+  "id": "TIU-15",
   "kat": "TIU",
   "modul": "Figural",
-  "sub": "Figural",
-  "judul": "Deret Gambar dan Analogi Figural",
-  "ringkas": "Pola rotasi, refleksi, dan jumlah sisi.",
-  "html": "<h2>Pola Umum</h2>\n<ul><li>Rotasi searah/jarak jam 45°, 90°, 180°.</li><li>Refleksi (cermin) dan pergantian warna.</li><li>Penambahan/pengurangan sisi atau elemen.</li></ul>\n<h2>Strategi</h2>\n<ul><li>Amati perubahan dari gambar 1 → 2, lalu 2 → 3.</li><li>Fokus pada satu elemen (posisi, jumlah, arah) pada satu waktu.</li></ul>",
+  "sub": "Figural Serial",
+  "judul": "Figural Serial: Pola Perubahan Rangkaian Gambar",
+  "ringkas": "Melacak rotasi, pergeseran posisi, penambahan elemen, dan siklus warna dalam seri gambar.",
+  "html": "<p><b>Figural Serial</b> mengukur kemampuan melihat pola perubahan berurutan dari satu gambar ke gambar berikutnya.</p>\n<h2>Checklist Analisis Cepat (Cek 1 Elemen per Waktu)</h2>\n<ol>\n<li><b>Rotasi:</b> apakah bangun/panah berputar 45°, 90°, atau 180° searah/berlawanan jarum jam?</li>\n<li><b>Pergeseran (Translasi):</b> ke mana titik/ikon berpindah di dalam kisi tiap langkah?</li>\n<li><b>Jumlah Elemen / Sisi:</b> apakah titik, garis, atau sisi bangun bertambah (+1) atau berkurang (-1)?</li>\n<li><b>Siklus Isi/Warna:</b> apakah isian bergantian penuh–kosong atau berganti warna tiap langkah?</li>\n</ol>\n<p class=\"tip\">Jangan analisis semua elemen sekaligus — lacak satu elemen dulu untuk langsung mencoret 2–3 opsi yang salah.</p>",
   "video": []
  },
  {
-  "id": "TIU-29",
+  "id": "TIU-16",
   "kat": "TIU",
   "modul": "Figural",
-  "sub": "Figural",
-  "judul": "Ketidaksamaan Gambar",
-  "ringkas": "Mencari gambar yang tidak mengikuti pola.",
-  "html": "<h2>Strategi</h2>\n<ul><li>Bandingkan tiap gambar terhadap mayoritas.</li><li>Periksa jumlah elemen, arah, posisi, dan warna.</li></ul>\n<p class=\"tip\">Kerjakan cepat dengan eliminasi: temukan 4 gambar yang konsisten, sisanya jawaban.</p>",
+  "sub": "Figural Analogi",
+  "judul": "Figural Analogi: Transformasi Pasangan Gambar",
+  "ringkas": "Menemukan aturan perubahan Gambar 1 → Gambar 2 lalu menerapkannya pada Gambar 3 → ?.",
+  "html": "<p><b>Figural Analogi</b> mengukur kemampuan bernalar melalui perbandingan dua gambar yang memiliki hubungan transformasi tertentu, lalu menerapkan aturan yang sama pada gambar ketiga.</p>\n<h2>Transformasi yang Paling Umum</h2>\n<ul>\n<li><b>Inversi warna/isian:</b> kosong ↔ terisi penuh, gelap ↔ aksen.</li>\n<li><b>Rotasi &amp; Refleksi:</b> diputar 90°/180° atau dicerminkan kiri–kanan / atas–bawah.</li>\n<li><b>Tukar peran luar–dalam:</b> bangun luar menjadi bangun dalam dan sebaliknya.</li>\n<li><b>Skala &amp; Jumlah:</b> diperbesar/diperkecil, digandakan (×2), atau dibagi dua (÷2).</li>\n<li><b>Penambahan/pengurangan sisi atau pembelahan garis.</b></li>\n</ul>",
   "video": []
  },
  {
-  "id": "TIU-30",
+  "id": "TIU-17",
   "kat": "TIU",
-  "modul": "TIU Umum",
-  "sub": "Umum",
-  "judul": "Kecepatan, Jarak, dan Waktu",
-  "ringkas": "Hubungan v, s, t dan kasus susul-menyusul.",
-  "html": "<h2>Rumus Dasar</h2>\n<p>v = s/t; s = v × t; t = s/v.</p>\n<h2>Susul-Menyusul</h2>\n<p>Waktu susul = jarak yang sudah ditempuh / selisih kecepatan.</p>\n<h2>Tips</h2>\n<ul><li>Samakan satuan (km/jam, meter/detik).</li><li>Gunakan tabel untuk soal berpapasan.</li></ul>",
+  "modul": "Figural",
+  "sub": "Penalaran Matriks",
+  "judul": "Penalaran Matriks 3×3 (Pembaruan Resmi CPNS 2026)",
+  "ringkas": "Memahami pola baris, kolom, dan perspektif pada matriks gambar 3×3 untuk menemukan sel yang hilang.",
+  "html": "<p><b>Pembaruan KepmenPAN-RB No. 674 Tahun 2026:</b> Pada kemampuan figural TIU, <b>Ketidaksamaan Gambar resmi ditiadakan</b> dan digantikan oleh <b>Penalaran Matriks</b>.</p>\n<h2>Apa yang Diukur?</h2>\n<p>Kemampuan memahami pola melalui berbagai perspektif (horizontal per baris, vertikal per kolom, maupun diagonal) pada matriks gambar 3×3 untuk menentukan gambar yang menyelesaikan sel tanda tanya (<code>?</code>).</p>\n<h2>5 Pola Matriks 3×3 Paling Utama</h2>\n<ol>\n<li><b>Persegi Latin (Distribusi Unik):</b> setiap baris dan kolom wajib memuat tepat 1 dari masing-masing 3 bentuk, 3 warna, atau 3 ukuran.</li>\n<li><b>Superposisi (Union / AND / XOR):</b> gambar kolom 3 adalah gabungan, irisan, atau selisih (XOR: yang bertumpuk hilang) dari kolom 1 dan kolom 2.</li>\n<li><b>Progresi Aritmetika:</b> jumlah titik/garis/sisi di kolom 3 = kolom 1 ± kolom 2, atau bertambah +1 tiap geser kanan/bawah.</li>\n<li><b>Rotasi Berjenjang:</b> objek berputar konsisten (mis. +90°) ke kanan dan ke bawah.</li>\n<li><b>Aturan Gabungan Baris × Kolom:</b> baris menentukan bangun luar, kolom menentukan bangun dalam (atau koordinat titik).</li>\n</ol>",
   "video": []
  },
  {
-  "id": "TKP-31",
+  "id": "TKP-18",
   "kat": "TKP",
   "modul": "Pelayanan Publik",
   "sub": "Pelayanan Publik",
-  "judul": "Pelayanan Publik",
-  "ringkas": "Sikap melayani, standar pelayanan, dan contoh soal TKP.",
-  "html": "<h2>Prinsip Pelayanan Publik</h2>\n<ul><li>Cepat, tepat, ramah, transparan, dan adil.</li><li>Mengutamakan kepentingan pengguna layanan.</li></ul>\n<h2>Contoh Sikap yang Dinilai Tinggi</h2>\n<ul><li>Memberi informasi jelas dan lengkap.</li><li>Tidak membeda-bedakan penerima layanan.</li><li>Bersikap sabar menghadapi keluhan.</li></ul>\n<p class=\"tip\">Pada soal TKP, pilih jawaban yang paling menunjukkan aksi nyata melayani, bukan sekadar janji.</p>",
+  "judul": "Pelayanan Publik: Ramah, Cekatan, dan Solutif",
+  "ringkas": "Memberikan layanan terbaik tanpa pamrih serta perbaikan kualitas layanan berkesinambungan.",
+  "html": "<p><b>Pelayanan Publik</b> menilai kemampuan menampilkan pelayanan terbaik kepada masyarakat sesuai tugas melalui sikap <b>ramah, respons cekatan, tanpa pamrih</b>, dan upaya perbaikan layanan berkesinambungan.</p>\n<h2>Ciri Opsi Skor 5</h2>\n<ul>\n<li>Mendahulukan kepentingan dan kepuasan penerima layanan sesuai SOP/aturan.</li>\n<li>Tetap tenang, empatik, dan segera menawarkan solusi konkret ketika ada keluhan atau kendala teknis.</li>\n<li>Tidak diskriminatif, tidak melempar tanggung jawab, dan berinisiatif memperbaiki kualitas layanan.</li>\n</ul>",
+  "video": [
+   {
+    "id": "2X4_JH6ZRlk",
+    "judul": "Bentuk Soal Asli TKP CPNS",
+    "topik": "Pelayanan Publik"
+   },
+   {
+    "id": "Gm9m3DJbCPM",
+    "judul": "Materi dan Konsep TKP CPNS",
+    "topik": "Konsep TKP"
+   }
+  ]
+ },
+ {
+  "id": "TKP-19",
+  "kat": "TKP",
+  "modul": "Jejaring Kerja",
+  "sub": "Jejaring Kerja",
+  "judul": "Jejaring Kerja dan Kolaborasi Internal-Eksternal",
+  "ringkas": "Membangun dan memelihara kolaborasi yang mendorong peran aktif berbagai pihak demi tujuan organisasi.",
+  "html": "<p><b>Jejaring Kerja</b> menilai kemampuan membangun dan memelihara <b>kolaborasi internal maupun eksternal</b> yang mendorong peran aktif berbagai pihak untuk mencapai tujuan organisasi.</p>\n<h2>Ciri Opsi Skor 5</h2>\n<ul>\n<li>Proaktif membuka komunikasi, mendengarkan masukan lintas unit/instansi, dan membangun sinergi.</li>\n<li>Menyelesaikan konflik tim melalui dialog konstruktif dan kerja sama, bukan menyalahkan atau bekerja sendiri.</li>\n<li>Berbagi informasi dan membantu rekan kerja tanpa mengorbankan tugas utama.</li>\n</ul>",
+  "video": [
+   {
+    "id": "CQUbIQ3Z5Lo",
+    "judul": "Serial TKP CPNS: Jejaring Kerja",
+    "topik": "Jejaring Kerja"
+   }
+  ]
+ },
+ {
+  "id": "TKP-20",
+  "kat": "TKP",
+  "modul": "Sosial Budaya",
+  "sub": "Sosial Budaya",
+  "judul": "Sosial Budaya: Toleransi dan Harmoni dalam Keberagaman",
+  "ringkas": "Membangun hubungan sosial positif dengan menghargai keragaman latar belakang sosial budaya.",
+  "html": "<p><b>Sosial Budaya</b> menilai kemampuan membangun hubungan sosial yang positif didasari penghargaan terhadap keberagaman suku, agama, adat, dan latar belakang budaya demi mewujudkan komunitas yang harmonis dan terintegrasi.</p>\n<h2>Ciri Opsi Skor 5</h2>\n<ul>\n<li>Menghormati adat dan tradisi setempat saat ditempatkan di daerah baru tanpa melanggar aturan kerja.</li>\n<li>Menjadi penengah yang adil, inklusif, dan merangkul seluruh pihak ketika muncul gesekan sosial.</li>\n<li>Memperlakukan semua warga/rekan secara setara tanpa stereotip.</li>\n</ul>",
   "video": []
  },
  {
-  "id": "TKP-32",
+  "id": "TKP-21",
+  "kat": "TKP",
+  "modul": "Adaptasi TIK",
+  "sub": "Adaptasi TIK",
+  "judul": "Adaptasi Perkembangan TIK secara Bijak dan Etis",
+  "ringkas": "Menerima dan memanfaatkan teknologi informasi guna mempermudah tugas sesuai etika.",
+  "html": "<p><b>Adaptasi terhadap Perkembangan TIK</b> (KepmenPAN-RB No. 674/2026) menilai kemampuan menyesuaikan diri melalui penerimaan serta pemanfaatan TIK secara bijak guna mempermudah penyelesaian tugas dengan tetap mematuhi <b>prinsip-prinsip etis yang relevan</b>.</p>\n<h2>Ciri Opsi Skor 5</h2>\n<ul>\n<li>Antusias mempelajari sistem/aplikasi digital baru dan membantu rekan yang mengalami kendala adaptasi.</li>\n<li>Menggunakan perangkat, data, dan media sosial dinas secara aman, akurat, dan bertanggung jawab (menjaga privasi data, verifikasi informasi).</li>\n<li>Memanfaatkan TIK untuk mempercepat transparansi dan efektivitas layanan publik.</li>\n</ul>",
+  "video": []
+ },
+ {
+  "id": "TKP-22",
   "kat": "TKP",
   "modul": "Profesionalisme",
   "sub": "Profesionalisme",
-  "judul": "Profesionalisme",
-  "ringkas": "Bekerja tuntas, bertanggung jawab, dan menjaga kualitas.",
-  "html": "<h2>Ciri Profesional</h2>\n<ul><li>Menyelesaikan tugas sampai tuntas dan tepat waktu.</li><li>Mengembangkan kompetensi secara terus-menerus.</li><li>Menjaga integritas dan komitmen pada aturan.</li></ul>\n<h2>Contoh Sikap Terbaik</h2>\n<ul><li>Memprioritaskan tugas negara di atas kepentingan pribadi.</li><li>Mau belajar dari rekan dan menerima masukan.</li></ul>",
+  "judul": "Profesionalisme, Akuntabilitas, dan Komitmen Kinerja",
+  "ringkas": "Menampilkan keahlian, mengedepankan akuntabilitas serta integritas, dan berkomitmen pada organisasi.",
+  "html": "<p><b>Profesionalisme</b> menilai kemampuan menampilkan keahlian di bidangnya, mengedepankan <b>akuntabilitas dan integritas</b>, serta menunjukkan komitmen dalam bekerja dan berkontribusi bagi organisasi.</p>\n<h2>Ciri Opsi Skor 5</h2>\n<ul>\n<li>Menyelesaikan tugas tepat waktu dengan kualitas terbaik sesuai prosedur, tidak menunda pekerjaan.</li>\n<li>Memisahkan kepentingan pribadi dari urusan dinas dan berani menolak intervensi yang melanggar aturan.</li>\n<li>Bertanggung jawab mengakui kesalahan jika terjadi, segera memperbaikinya, dan terus mengembangkan kompetensi diri.</li>\n</ul>",
   "video": [
    {
     "id": "1KW-XXlFtHU",
     "judul": "Soal HOTS TKP: Profesionalisme",
     "topik": "Profesionalisme"
-   }
-  ]
- },
- {
-  "id": "TKP-33",
-  "kat": "TKP",
-  "modul": "Jejaring Kerja",
-  "sub": "Jejaring Kerja",
-  "judul": "Jejaring Kerja dan Kolaborasi",
-  "ringkas": "Membangun relasi, kerja sama tim, dan berbagi informasi.",
-  "html": "<h2>Nilai Jejaring Kerja</h2>\n<ul><li>Membangun hubungan baik dengan rekan dan pihak lain.</li><li>Berkontribusi dalam kerja tim.</li><li>Berbagi informasi yang relevan untuk kemajuan bersama.</li></ul>\n<h2>Contoh Sikap Terbaik</h2>\n<ul><li>Mengajak diskusi untuk solusi terbaik.</li><li>Menjaga komunikasi lintas unit.</li></ul>",
-  "video": [
-   {
-    "id": "CQUbIQ3Z5Lo",
-    "judul": "Serial TKP: Jejaring Kerja",
-    "topik": "Jejaring kerja"
-   }
-  ]
- },
- {
-  "id": "TKP-34",
-  "kat": "TKP",
-  "modul": "Anti Radikalisme",
-  "sub": "Anti Radikalisme",
-  "judul": "Anti Radikalisme",
-  "ringkas": "Sikap ASN terhadap paham radikal.",
-  "html": "<h2>Prinsip</h2>\n<ul><li>Setia pada Pancasila, NKRI, dan UUD 1945.</li><li>Menolak paham yang bertentangan dengan ideologi negara.</li><li>Tidak menyebarkan kebencian berbasis SARA.</li></ul>\n<h2>Contoh Sikap</h2>\n<ul><li>Melaporkan indikasi radikalisme melalui jalur resmi.</li><li>Menjaga kerukunan dan toleransi di lingkungan kerja.</li></ul>",
-  "video": []
- },
- {
-  "id": "TKP-35",
-  "kat": "TKP",
-  "modul": "Sosial Budaya",
-  "sub": "Sosial Budaya",
-  "judul": "Sosial Budaya",
-  "ringkas": "Kepekaan sosial, kearifan lokal, dan harmoni keberagaman.",
-  "html": "<h2>Prinsip</h2>\n<ul><li>Menghargai keberagaman suku, agama, dan budaya.</li><li>Menjaga kerukunan dan gotong royong.</li></ul>\n<h2>Contoh Sikap</h2>\n<ul><li>Beradaptasi dengan budaya setempat saat ditempatkan.</li><li>Menghargai pendapat berbeda dalam musyawarah.</li></ul>",
-  "video": []
- },
- {
-  "id": "TKP-36",
-  "kat": "TKP",
-  "modul": "Teknologi Informasi",
-  "sub": "Teknologi Informasi",
-  "judul": "Teknologi Informasi dan Komunikasi",
-  "ringkas": "Sikap ASN terhadap TIK dan etika digital.",
-  "html": "<h2>Prinsip</h2>\n<ul><li>Menggunakan TIK untuk meningkatkan kinerja.</li><li>Menjaga kerahasiaan data dan informasi.</li><li>Bijak bermedia sosial; tidak menyebarkan hoaks.</li></ul>\n<h2>Contoh Sikap</h2>\n<ul><li>Memverifikasi kebenaran informasi sebelum membagikan.</li><li>Menggunakan perangkat kantor untuk kepentingan tugas.</li></ul>",
-  "video": []
- },
- {
-  "id": "TKP-37",
-  "kat": "TKP",
-  "modul": "TKP Umum",
-  "sub": "Umum",
-  "judul": "Strategi Umum Menjawab TKP",
-  "ringkas": "Pola skor 1-5 dan cara memilih jawaban terbaik.",
-  "html": "<h2>Prinsip Penilaian</h2>\n<p>Setiap opsi bernilai 1–5. Pilih jawaban yang paling mencerminkan sikap ASN ideal.</p>\n<h2>Urutan Prioritas</h2>\n<ol><li>Aksi nyata dan langsung menyelesaikan masalah.</li><li>Melibatkan pihak terkait secara profesional.</li><li>Hindari menunda, menyalahkan, atau pasif.</li></ol>\n<p class=\"tip\">Jawaban \"diam dan menunggu instruksi\" hampir selalu skor rendah.</p>",
-  "video": [
-   {
-    "id": "2X4_JH6ZRlk",
-    "judul": "Bentuk Soal Asli TKP",
-    "topik": "Bentuk soal asli"
    },
    {
     "id": "B71Ssmd_MhQ",
-    "judul": "Belajar TKP: Strategi Lolos Nilai Ambang Batas",
+    "judul": "Strategi Lolos Nilai Ambang Batas TKP 2026",
     "topik": "Strategi TKP"
    }
   ]
  },
  {
-  "id": "TWK-38",
-  "kat": "TWK",
-  "modul": "Pancasila",
-  "sub": "Pancasila",
-  "judul": "Pancasila sebagai Ideologi Terbuka",
-  "ringkas": "Nilai dasar, instrumental, dan praksis dalam kehidupan bernegara.",
-  "html": "<p>Pancasila disebut ideologi terbuka karena nilai dasarnya tetap, sedangkan penerapannya dapat menjawab perubahan zaman melalui aturan dan kebijakan yang sesuai konstitusi.</p><h2>Tiga Tingkatan Nilai</h2><ul><li><b>Nilai dasar:</b> prinsip pokok dalam lima sila.</li><li><b>Nilai instrumental:</b> penjabaran nilai dasar dalam konstitusi, undang-undang, dan kebijakan.</li><li><b>Nilai praksis:</b> pelaksanaan nyata oleh penyelenggara negara dan warga.</li></ul><p>Bentuk kebijakan dapat berubah, tetapi tidak boleh bertentangan dengan nilai dasar Pancasila.</p>",
-  "video": []
- },
- {
-  "id": "TWK-39",
-  "kat": "TWK",
-  "modul": "UUD 1945",
-  "sub": "UUD 1945",
-  "judul": "Hak Asasi Manusia dalam UUD 1945",
-  "ringkas": "Kelompok hak konstitusional dan batas pelaksanaannya.",
-  "html": "<p>UUD NRI 1945 memuat jaminan hak asasi manusia terutama dalam Bab XA, Pasal 28A sampai Pasal 28J.</p><h2>Contoh Kelompok Hak</h2><ul><li>Hak hidup dan mempertahankan kehidupan.</li><li>Hak membentuk keluarga serta perlindungan anak.</li><li>Hak mengembangkan diri dan memperoleh pendidikan.</li><li>Hak atas kepastian hukum, pekerjaan, kebebasan beragama, berpendapat, dan berkumpul.</li></ul><p>Pasal 28J mengatur kewajiban menghormati hak orang lain serta pembatasan yang ditetapkan dengan undang-undang untuk tujuan yang sah.</p><p class=\"tip\">Dalam soal kasus, periksa keseimbangan hak individu, hak orang lain, dan dasar hukum.</p>",
-  "video": []
- },
- {
-  "id": "TWK-40",
-  "kat": "TWK",
-  "modul": "Tata Negara",
-  "sub": "Tata Negara",
-  "judul": "Pemisahan Kekuasaan dan Checks and Balances",
-  "ringkas": "Hubungan cabang kekuasaan negara pasca-amandemen.",
-  "html": "<p>UUD NRI 1945 membagi fungsi kekuasaan negara dan menyediakan mekanisme saling mengawasi. Beberapa fungsi melibatkan lebih dari satu lembaga.</p><h2>Contoh Hubungan</h2><ul><li>Rancangan undang-undang dibahas Presiden dan DPR untuk mendapat persetujuan bersama.</li><li>DPR memiliki fungsi legislasi, anggaran, dan pengawasan.</li><li>Mahkamah Konstitusi menguji undang-undang terhadap UUD.</li><li>Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang.</li></ul><p class=\"tip\">Jangan tertukar: MK menguji UU terhadap UUD; MA menguji peraturan di bawah UU terhadap UU.</p>",
-  "video": []
- },
- {
-  "id": "TWK-41",
-  "kat": "TWK",
-  "modul": "Tata Negara",
-  "sub": "Tata Negara",
-  "judul": "Pemilu dan Lembaga Perwakilan",
-  "ringkas": "Asas pemilu serta peran DPR, DPD, dan MPR.",
-  "html": "<p>Pasal 22E UUD NRI 1945 mengatur pemilu yang langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun.</p><h2>Lembaga Perwakilan</h2><ul><li><b>DPR:</b> fungsi legislasi, anggaran, dan pengawasan.</li><li><b>DPD:</b> mewakili daerah dan membahas rancangan undang-undang tertentu terkait daerah sesuai UUD.</li><li><b>MPR:</b> terdiri atas anggota DPR dan DPD; berwenang mengubah dan menetapkan UUD.</li></ul><p>Identifikasi apakah soal membahas pembentukan undang-undang, aspirasi daerah, pengawasan pemerintah, atau kewenangan konstitusional.</p>",
-  "video": []
- },
- {
-  "id": "TWK-42",
-  "kat": "TWK",
-  "modul": "Sejarah Nasional",
-  "sub": "Sejarah Nasional",
-  "judul": "Sumpah Pemuda dan Pergerakan Nasional",
-  "ringkas": "Kongres Pemuda II dan arti penting persatuan nasional.",
-  "html": "<p>Kongres Pemuda II berlangsung pada 27–28 Oktober 1928. Ikrar Sumpah Pemuda menegaskan satu tanah air, satu bangsa, dan bahasa persatuan Indonesia.</p><h2>Makna Sejarah</h2><ul><li>Perjuangan melampaui identitas kedaerahan.</li><li>Bahasa Indonesia menjadi bahasa persatuan tanpa menghapus bahasa daerah.</li><li>Persatuan menjadi modal penting gerakan kemerdekaan.</li></ul><p>Contoh kerja bersama lintas suku atau daerah demi kepentingan nasional mencerminkan semangat persatuan, bukan penyeragaman budaya.</p>",
-  "video": []
- },
- {
-  "id": "TWK-43",
-  "kat": "TWK",
-  "modul": "Bahasa Indonesia",
-  "sub": "Bahasa Indonesia",
-  "judul": "Gagasan Utama dan Simpulan Bacaan",
-  "ringkas": "Teknik menemukan pokok pikiran dan simpulan yang didukung teks.",
-  "html": "<h2>Menemukan Gagasan Utama</h2><ul><li>Baca paragraf utuh, bukan hanya kalimat dengan kata paling sering muncul.</li><li>Periksa hubungan kalimat utama dengan kalimat penjelas.</li><li>Gagasan utama mencakup isi paragraf, bukan satu detail.</li></ul><h2>Menyusun Simpulan</h2><p>Simpulan harus mengikuti informasi dalam bacaan. Jangan menambah sebab, penilaian, atau prediksi yang tidak didukung teks.</p><p class=\"tip\">Singkirkan pilihan yang terlalu luas, terlalu sempit, atau memasukkan informasi baru.</p>",
-  "video": []
- },
- {
-  "id": "TWK-44",
-  "kat": "TWK",
-  "modul": "TWK Umum",
-  "sub": "TWK Umum",
-  "judul": "Etika dan Netralitas ASN",
-  "ringkas": "Profesionalitas, konflik kepentingan, dan pelayanan yang adil.",
-  "html": "<p>ASN menjalankan tugas berdasarkan peraturan, kepentingan publik, kompetensi, dan kode etik. Keputusan kedinasan harus dapat dipertanggungjawabkan.</p><h2>Saat Ada Konflik Kepentingan</h2><ol><li>Kenali hubungan pribadi yang dapat memengaruhi keputusan.</li><li>Ungkapkan melalui mekanisme yang berlaku dan hindari mengambil keputusan yang bias.</li><li>Ikuti arahan pihak berwenang serta dokumentasikan proses secara wajar.</li></ol><p>Pelayanan tidak boleh dibedakan berdasarkan pilihan politik, kedekatan, suku, agama, atau status pemohon.</p>",
-  "video": []
- },
- {
-  "id": "TIU-45",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Pecahan, Desimal, dan Persentase",
-  "ringkas": "Konversi bentuk bilangan dan strategi menghitung persentase.",
-  "html": "<h2>Konversi Dasar</h2><ul><li>Pecahan ke persen: kalikan 100%.</li><li>Persen ke desimal: bagi 100; misalnya 12% = 0,12.</li><li>Desimal ke pecahan: tulis sebagai persepuluhan atau perseratus, lalu sederhanakan.</li></ul><h2>Perubahan Persentase</h2><p>Setelah kenaikan p%, nilai = nilai awal × (1 + p/100). Setelah penurunan p%, nilai = nilai awal × (1 − p/100). Basis berubah setelah setiap perubahan.</p><p class=\"tip\">Ubah angka ke bentuk yang paling mudah dihitung sebelum mengoperasikan.</p>\n<h2>Konversi dan operasi pecahan</h2><ul><li>3/8 = 0,375 = 37,5%.</li><li>0,04 = 4/100 = 1/25 = 4%.</li><li>12,5% = 0,125 = 1/8.</li></ul><p>Penjumlahan pecahan perlu penyebut sama. Perkalian mengalikan pembilang dan penyebut; pembagian dikalikan dengan kebalikan pecahan kedua. Contoh: 2/3 + 3/4 = 17/12.</p><h2>Persen dari nilai</h2><p>15% dari 240 = 0,15 × 240 = 36. Untuk perubahan beruntun, kalikan faktor setiap perubahan.</p><p class='tip'>Ingat pasangan praktis: 1/2=50%, 1/4=25%, 1/5=20%, 1/8=12,5%.</p>",
-  "video": []
- },
- {
-  "id": "TIU-46",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Rata-Rata dan Data Sederhana",
-  "ringkas": "Menghitung mean dan memahami perubahan nilai rata-rata.",
-  "html": "<p>Rata-rata aritmetika adalah jumlah nilai dibagi banyaknya data. Jika rata-rata n data adalah r, jumlah data = n × r.</p><h2>Contoh</h2><p>Rata-rata 4 nilai adalah 12, sehingga jumlahnya 48. Jika nilai kelima adalah 18, rata-rata baru = 66 ÷ 5 = 13,2.</p><h2>Perubahan Data</h2><p>Jika satu nilai diganti, sesuaikan jumlah total dengan selisih nilai baru dan lama. Jangan merata-ratakan rata-rata kelompok tanpa mempertimbangkan jumlah anggota tiap kelompok.</p>\n<h2>Rata-rata sebagai jumlah</h2><p>Jumlah data = rata-rata × banyak data. Rata-rata 5 nilai adalah 72, maka jumlahnya 360. Nilai keenam 84 menghasilkan rata-rata baru (360+84) ÷ 6 = 74.</p><h2>Perubahan dan gabungan kelompok</h2><p>Jika nilai x diganti y, jumlah total berubah sebesar y−x. Untuk kelompok berbeda ukuran, gunakan rata-rata tertimbang: 10 orang rata-rata 70 dan 20 orang rata-rata 80 memberi (10×70 + 20×80) ÷ 30 = 76⅔.</p><p class='tip'>Jangan merata-ratakan rata-rata kelompok tanpa memperhitungkan jumlah anggota.</p>",
-  "video": []
- },
- {
-  "id": "TIU-47",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Kerja Bersama dan Perbandingan Waktu",
-  "ringkas": "Model laju kerja untuk soal pekerja, mesin, dan durasi.",
-  "html": "<p>Jika satu pekerjaan selesai dalam t satuan waktu, lajunya adalah 1/t pekerjaan per satuan waktu. Untuk laju konstan yang bekerja bersama, jumlahkan laju, bukan durasi.</p><h2>Contoh</h2><p>A menyelesaikan pekerjaan dalam 6 jam dan B dalam 3 jam. Laju bersama = 1/6 + 1/3 = 1/2 pekerjaan per jam, sehingga waktu bersama 2 jam.</p><p>Pastikan satuan sama dan perhitungkan jeda atau perubahan laju bila disebutkan.</p>\n<h2>Kerja bersama sebagai laju</h2><p>Jika satu pekerjaan selesai dalam t jam, lajunya 1/t pekerjaan per jam. A selesai 6 jam dan B selesai 3 jam: laju bersama 1/6 + 1/3 = 1/2 pekerjaan per jam, sehingga waktunya 2 jam.</p><h2>Pekerja dan durasi</h2><p>Untuk produktivitas konstan, pekerja × waktu tetap. 8 orang selama 15 hari setara 120 hari-orang; 12 orang memerlukan 10 hari.</p><h2>Laju berlawanan</h2><p>Keran mengisi 1/4 bak per jam, saluran mengosongkan 1/6: laju bersih 1/12 bak per jam.</p><p class='tip'>Samakan satuan waktu dan kurangi laju yang menghambat pekerjaan.</p>",
-  "video": []
- },
- {
-  "id": "TIU-48",
-  "kat": "TIU",
-  "modul": "Numerik",
-  "sub": "Numerik",
-  "judul": "Kecepatan Rata-Rata",
-  "ringkas": "Membedakan rata-rata kecepatan dari rata-rata aritmetika.",
-  "html": "<p>Kecepatan rata-rata = jarak total ÷ waktu total. Jangan langsung merata-ratakan dua kecepatan jika jarak atau durasi perjalanan berbeda.</p><h2>Langkah Kerja</h2><ol><li>Tentukan apakah jarak atau waktu yang sama.</li><li>Hitung jarak dan waktu tiap bagian.</li><li>Jumlahkan masing-masing, lalu bagi jarak total dengan waktu total.</li></ol><p class=\"tip\">Samakan satuan terlebih dahulu, misalnya km/jam dan menit.</p>\n<h2>Jarak total dibagi waktu total</h2><p>Kecepatan rata-rata = jarak total ÷ waktu total; bukan selalu rata-rata aritmetika kecepatan.</p><h2>Jarak sama</h2><p>Tempuh 60 km pada 30 km/jam lalu 60 km pada 60 km/jam. Waktu total 2+1=3 jam, jarak total 120 km, sehingga kecepatan rata-rata 40 km/jam.</p><h2>Waktu sama</h2><p>30 km/jam selama 1 jam dan 60 km/jam selama 1 jam menempuh 90 km dalam 2 jam: rata-rata 45 km/jam.</p><p class='tip'>Buat tabel jarak, kecepatan, waktu; samakan satuan sebelum menghitung.</p>",
-  "video": []
- },
- {
-  "id": "TIU-49",
-  "kat": "TIU",
-  "modul": "Logika",
-  "sub": "Logika",
-  "judul": "Pernyataan, Negasi, dan Kuantor",
-  "ringkas": "Menerjemahkan kata semua, sebagian, tidak ada, dan negasinya.",
-  "html": "<h2>Kuantor</h2><ul><li>Semua A adalah B: setiap anggota A termasuk B.</li><li>Sebagian A adalah B: minimal ada satu anggota yang termasuk keduanya.</li><li>Tidak ada A yang B: kedua kelompok tidak beririsan.</li></ul><h2>Negasi</h2><ul><li>Negasi “semua A adalah B” ialah “ada A yang bukan B”.</li><li>Negasi “ada A yang B” ialah “tidak ada A yang B”.</li></ul><p>Dari “semua dokter tenaga kesehatan” tidak dapat disimpulkan “semua tenaga kesehatan dokter”.</p>",
-  "video": []
- },
- {
-  "id": "TIU-50",
-  "kat": "TIU",
-  "modul": "Deret Angka",
-  "sub": "Deret Angka",
-  "judul": "Pola dan Kombinasi Operasi Deret",
-  "ringkas": "Menguji selisih, rasio, dan pola berselang-seling.",
-  "html": "<h2>Urutan Pemeriksaan</h2><ol><li>Hitung selisih antarangka.</li><li>Jika selisih tidak tetap, periksa selisih tingkat kedua.</li><li>Periksa rasio atau operasi berulang.</li><li>Pisahkan posisi ganjil dan genap untuk pola berselang-seling.</li></ol><h2>Contoh</h2><p>Pada deret 2, 5, 10, 17, selisihnya 3, 5, 7. Pola selisih bertambah 2, sehingga selisih berikutnya dapat diuji sebagai 9.</p><p>Gunakan aturan sederhana yang menjelaskan semua suku.</p>\n<h2>Periksa pola berurutan</h2><ol><li>Selisih dan selisih tingkat kedua.</li><li>Rasio atau operasi berulang.</li><li>Pisahkan posisi ganjil dan genap.</li><li>Uji kombinasi operasi sederhana.</li></ol><h2>Contoh operasi bergantian</h2><p>3, 7, 14, 18, 36 menerapkan +4, ×2, +4, ×2; suku berikutnya 40.</p><p>Periksa setiap transisi, lalu substitusikan pilihan jawaban untuk memastikan pola konsisten.</p><p class='tip'>Jangan menerima aturan yang hanya cocok pada sebagian deret.</p>",
-  "video": []
- },
- {
-  "id": "TKP-51",
+  "id": "TKP-23",
   "kat": "TKP",
-  "modul": "Orientasi Pelayanan",
-  "sub": "Orientasi Pelayanan",
-  "judul": "Layanan yang Cepat dan Tetap Akurat",
-  "ringkas": "Menyeimbangkan kecepatan, ketepatan, dan prosedur layanan.",
-  "html": "<p>Kecepatan layanan tidak berarti melewati verifikasi atau mengabaikan hak pemohon. Pahami kebutuhan, cek persyaratan, lalu jelaskan proses dengan bahasa yang mudah dimengerti.</p><h2>Jika Terjadi Antrean</h2><ul><li>Atur alur sesuai prosedur dan urgensi yang diatur.</li><li>Berikan informasi waktu tunggu dan persyaratan secara jujur.</li><li>Jika ada kendala sistem, sampaikan alternatif resmi dan tindak lanjut.</li></ul><p>Hindari mendahulukan kenalan atau menjanjikan penyelesaian yang tidak dapat dipastikan.</p>",
-  "video": []
- },
- {
-  "id": "TKP-52",
-  "kat": "TKP",
-  "modul": "Akuntabilitas",
-  "sub": "Akuntabilitas",
-  "judul": "Tanggung Jawab dan Pelaporan Kesalahan",
-  "ringkas": "Mengakui kekeliruan, membatasi dampak, dan memperbaiki proses.",
-  "html": "<p>Akuntabilitas berarti bersedia menjelaskan keputusan dan hasil kerja sesuai kewenangan. Jika menemukan kesalahan, jangan menutupinya atau mengubah catatan tanpa prosedur.</p><h2>Langkah yang Bertanggung Jawab</h2><ol><li>Pastikan fakta dan dampak kesalahan.</li><li>Segera laporkan kepada atasan atau kanal yang berwenang.</li><li>Ambil langkah koreksi yang diizinkan dan informasikan pihak terdampak bila perlu.</li><li>Catat pembelajaran agar kesalahan serupa dapat dicegah.</li></ol>",
-  "video": []
- },
- {
-  "id": "TKP-53",
-  "kat": "TKP",
-  "modul": "Adaptabilitas",
-  "sub": "Adaptabilitas",
-  "judul": "Beradaptasi dengan Perubahan Prosedur",
-  "ringkas": "Mempelajari perubahan kerja tanpa mengabaikan aturan dan mutu.",
-  "html": "<p>Perubahan prosedur atau teknologi menuntut ASN belajar dan menyesuaikan cara kerja. Adaptif bukan berarti bertindak tanpa arahan.</p><h2>Respons yang Tepat</h2><ul><li>Baca petunjuk resmi dan pastikan versi yang berlaku.</li><li>Ikuti pelatihan atau minta penjelasan bila ada bagian yang belum dipahami.</li><li>Uji cara baru sesuai kewenangan, lalu bantu rekan memahami perubahan.</li><li>Sampaikan kendala berdasarkan bukti dan usulkan perbaikan.</li></ul><p>Jangan tetap memakai cara lama yang sudah dicabut atau membuat prosedur sendiri.</p>",
-  "video": []
- },
- {
-  "id": "TKP-54",
-  "kat": "TKP",
-  "modul": "Kompetensi",
-  "sub": "Kompetensi",
-  "judul": "Belajar dan Mengembangkan Kompetensi",
-  "ringkas": "Mengenali kesenjangan kemampuan dan menerapkan hasil belajar.",
-  "html": "<p>Kompetensi berkembang melalui pembelajaran yang relevan dengan tugas. Pilih tindakan yang menghasilkan perbaikan kerja, bukan sekadar mengikuti kegiatan tanpa penerapan.</p><h2>Rencana Pengembangan</h2><ol><li>Kenali kemampuan yang dibutuhkan dan bagian yang perlu ditingkatkan.</li><li>Pilih sumber belajar atau bimbingan yang sesuai.</li><li>Terapkan pengetahuan pada tugas dalam batas kewenangan.</li><li>Minta umpan balik dan evaluasi hasil.</li></ol><p>Berbagi pengetahuan dengan rekan juga membantu meningkatkan mutu tim.</p>",
-  "video": []
- },
- {
-  "id": "TKP-55",
-  "kat": "TKP",
-  "modul": "Integritas",
-  "sub": "Integritas",
-  "judul": "Menghadapi Gratifikasi dan Tekanan",
-  "ringkas": "Menolak pemberian atau intervensi yang dapat memengaruhi keputusan.",
-  "html": "<p>Keputusan kedinasan harus bebas dari pengaruh pemberian, tekanan, dan kepentingan pribadi. Ikuti ketentuan instansi dan peraturan yang berlaku terkait gratifikasi.</p><h2>Langkah Aman</h2><ul><li>Tolak secara sopan jika pemberian berpotensi memengaruhi tugas atau melanggar ketentuan.</li><li>Jaga komunikasi tetap profesional dan hindari membuat kesepakatan pribadi.</li><li>Laporkan melalui mekanisme resmi bila pemberian tidak dapat ditolak atau situasinya meragukan.</li><li>Catat fakta yang relevan dan minta arahan unit berwenang.</li></ul><p class=\"tip\">Jangan menentukan sendiri bahwa pemberian aman hanya karena nilainya kecil; periksa aturan yang berlaku.</p>",
-  "video": []
+  "modul": "Anti Radikalisme",
+  "sub": "Anti Radikalisme",
+  "judul": "Anti Radikalisme: Bijak, Inklusif, dan Setia pada Pancasila",
+  "ringkas": "Menolak kekerasan serta pemaksaan kehendak atas keyakinan pribadi dan menjaga ideologi bangsa.",
+  "html": "<p><b>Anti Radikalisme</b> menilai kemampuan berpikir dan bertindak secara bijak, menolak segala bentuk perilaku kekerasan dan/atau pemaksaan kehendak atas keyakinan pribadi (agama, politik, aliran), serta menerima perbedaan ideologi yang tidak bertentangan dengan ideologi bangsa.</p>\n<h2>Ciri Opsi Skor 5</h2>\n<ul>\n<li>Mengedepankan tabayun/klarifikasi, dialog persuasif, dan edukasi rasional — bukan main hakim sendiri atau menyebar balik kebencian.</li>\n<li>Menolak tegas hoaks, ujaran kebencian, intoleransi, serta paham yang bertentangan dengan Pancasila dan UUD 1945.</li>\n<li>Melaporkan indikasi ancaman keamanan/radikalisme serius melalui jalur resmi yang berwenang.</li>\n</ul>",
+  "video": [
+   {
+    "id": "C7eBOStdAn8",
+    "judul": "Latihan Wajib TKP CPNS 2026",
+    "topik": "TKP 2026"
+   }
+  ]
  }
 ]

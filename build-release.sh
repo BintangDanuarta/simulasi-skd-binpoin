@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-VERSION="${VERSION:-0.1.0-beta.1}"
+VERSION="${VERSION:-0.2.0-beta.1}"
 TARGET="${1:-$(rustc -vV | sed -n 's/^host: //p')}"
 APP="simulasi-skd-binpoin-${VERSION}-${TARGET}"
 OUT="release"
 mkdir -p "$OUT"
-cargo build --release --locked --target "$TARGET"
+npm run build
+cargo build --release --target "$TARGET"
 BIN="target/$TARGET/release/simulasi-skd-binpoin"
 case "$TARGET" in *windows*) BIN+=".exe";; esac
 STAGE="$OUT/$APP"
@@ -15,7 +16,7 @@ mkdir -p "$STAGE/data" "$STAGE/static"
 install -m 755 "$BIN" "$STAGE/"
 install -m 644 data/questions.json data/materi.json "$STAGE/data/"
 [ ! -f data/video.json ] || install -m 644 data/video.json "$STAGE/data/"
-install -m 644 static/app.js static/index.html static/style.css static/binpoin-logo.png static/favicon.ico "$STAGE/static/"
+cp -R static/* "$STAGE/static/"
 printf 'Simulasi SKD by Binpoin — Beta %s\n\n' "$VERSION" > "$STAGE/README.txt"
 cat >> "$STAGE/README.txt" <<'TXT'
 MACOS: IMPORTANT — this beta is not signed/notarized by Apple. Gatekeeper may show

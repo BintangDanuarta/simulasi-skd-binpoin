@@ -10,3 +10,7 @@ __pycache__/
 /landing/.next/
 /target/macos/
 .DS_Store
+.env
+.env.local
+.env.*.local
+client_secret_*.json
